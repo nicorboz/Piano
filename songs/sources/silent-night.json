@@ -1,0 +1,111 @@
+{
+ "id": "silent-night",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/16/2/QmY3PppQpT4J8KdNpeoJFs44wyAhRLfdshFM47CDfKeBy6.mxl",
+  "title": "Silent Night (SATB)",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/8/144086.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/5/55/QmfYhywhYp5v5dLCaVTVfzUNyAMLArwCXovZgaVTSEPDaN.mxl",
+   "title": "Silent night",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/36/QmPpuXp18UD5m5Ttre2ya4Kw3KdBnJg5bgomAYPkXiMWAv.mxl",
+   "title": "Silent Night - Simple Guitar Tab and Chords",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/9/QmUagJFotARWYnZ3vmA8VzZaQMePnFBWppixQhSXvcN6rF.mxl",
+   "title": "Silent night / Stille nacht / glade jul (SSA)",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/9/Qmdatq2f7ncmDTBB2QY86PXPgMyuiaHYT5ShXbjf1JNHSe.mxl",
+   "title": "Stille Nacht (Silent Night) - E-Organ",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/8/15/QmQdQXLzxp1FjuXQVhVspTk4pcenwN8PkRDf3tVPJWTG1F.mxl",
+   "title": "Douce nuit Sainte nuit. piano facile",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/52/QmPxg6Zs9JeFfbwB3KPnaU5EHdGfJqRqjtB7ZvvaJdupm1.mxl",
+   "title": "Silent night - Fingerstyle ukulele arrangement by Dereck Dreamer",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/16/21/QmYgtzbqkKAaMQYzxFcXoDQHfo1rBLNPR9682HBfd1TUAg.mxl",
+   "title": "Stille Nacht Heilige Nacht",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/21/QmZg2B2WKAv6tYVLz52dciiq5Y36wzDRpVzhCqKk69M33P.mxl",
+   "title": "Silent Night Full Orchestra",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/54/QmVypKE9kJxvEm44K1Z8DZeeQNQBepxgdiVn8C2DW6G4Ds.mxl",
+   "title": "Stille Nacht",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/22/QmbGur7BYPjAHFg5mgk6cJ5gsxpqhN46aFuBiRY5uVLLXu.mxl",
+   "title": "Silent Night Trombone Duet",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/54/QmVyjMKYKNzmqgPoHgBJrFZd1Sm21Y7Pb8QUmNnMzD2NNb.mxl",
+   "title": "Silent Night Strings Quartet Trace Jones",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/5/37/QmfPBedDvpAXfGuPh8SW54fKD8RSG27PzBFsWR8kYpcFyg.mxl",
+   "title": "Silent Night",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/12/QmVB8P5oGauwHLf2Nnj2DAhDRi5EURYuqRd8ffR8dpmUEL.mxl",
+   "title": "Stille Nacht",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/22/QmbGudm6JgoWnHfyAHN6FkUhrVe38XyMkfmzXJLyczWSWh.mxl",
+   "title": "Silent Night",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/18/QmbEqRZ5uz7vqMz6npcUkuLh5sXt6kNUCrmsW2wKgmqUZA.mxl",
+   "title": "Silent Night - Franz Xaver Gruber",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/1/39/QmbQLJvk1wKpvt5FUccvtH2cBUzcrsmuqXemG97G13gP7b.mxl",
+   "title": "Franz Xaver Gruber - Silent Night",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/1/45/QmbTemZFSTM4csAEatfqaPUqYD6efCMon42WNzd1dD8w9E.mxl",
+   "title": "Silent night - Piano and 2 Flutes",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/12/QmbBThJ2gHsW8XbpZ3U5kfEpQAKQuT7iFLbSeVH4gy1M2Z.mxl",
+   "title": "Silent Night",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 39,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "11 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

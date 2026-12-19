@@ -1,0 +1,24 @@
+{
+ "id": "dagobert",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/3/56/QmdzA6ijFyY411ARn7Zx6JdRYcmUEkdDab9cjWQUacPF5B.mxl",
+  "title": "Traditional music - Le bon roi Dagobert",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/1/4815873.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/10/15/QmSdJCAjwvTzCyn9phz9gAtwfJUCMrpjYuhGZj7gQz6S4S.mxl",
+   "title": "Traditional music - Le bon roi Dagobert",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 2,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

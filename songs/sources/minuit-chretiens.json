@@ -1,0 +1,66 @@
+{
+ "id": "minuit-chretiens",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/6/33/QmNn9zirFXbaZy1mLEdtZ6922j2xFtY1w7Zg9m3TAYunrx.mxl",
+  "title": "O Holy Night",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/6/5882337.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/3/46/QmdugSTyTmTXBZVyeSSRmixBFkQ1KNiYty5BYkb7XZARxZ.mxl",
+   "title": "O Holy Night (Piano/Vocal Arr.)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/1/6/Qmb7r4RkDUeCL7ypdUJUMWPYQCBsh8WpDr67ZUWN4gCB6f.mxl",
+   "title": "O Holy Night",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/7/QmZ8F4c5VDS76qURZkKjzFm5qA4eBDMH5WXZohncbLw5ZP.mxl",
+   "title": "O Holy Night",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/16/11/QmYbPBkcTTsQ4ULTMJAMjdttKsit2x9QKJ4pCUDVs19dkY.mxl",
+   "title": "Adolphe Adam - O Holy Night",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/16/39/QmYQaSQ1qfK2gGYztT1xJ353ibiZE9D2Z9W1LNQDitVp7p.mxl",
+   "title": "Adolphe Adam - O Holy Night",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/43/QmUSMJvz2tVLk1EFoMdE9DTMV7wXi53ZxqBheuekAKN2WF.mxl",
+   "title": "Adolphe Adam - O Holy Night [D}",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/34/QmUNjEGGj6WnWX1ghCEKVZdhvSA4skUjCZZkUZVvDgtsFb.mxl",
+   "title": "O Holy Night",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/11/17/QmTeTtZfsW8uiBZtFUDGxaqviPgrFwbY7PaHw7hV2T8Zoz.mxl",
+   "title": "O Holy Night",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/44/QmVtonTtPr4HSYYYT2WyAahH7VGFXC4auCoUZKQwVYSPAi.mxl",
+   "title": "Adolphe Adam - O Holy Night",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 29,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "13 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

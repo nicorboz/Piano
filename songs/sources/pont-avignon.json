@@ -1,0 +1,18 @@
+{
+ "id": "pont-avignon",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/3/28/QmdkjCr2uUUhifbxjeFFQoEjJz8pbv18KmevPJtsud7xgM.mxl",
+  "title": "Sur le pont d'Avignon",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/8/4556762.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 1,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

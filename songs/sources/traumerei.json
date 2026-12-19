@@ -1,0 +1,21 @@
+{
+ "id": "traumerei",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/8/18/QmQEs8NxZc6v84LbziihkLqVvarMEStS2mgJeKAEHpRsq7.mxl",
+  "title": "Traumereï",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/1/26659.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 1,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "21 notes différentes (version facile : 5 à 8 visées)",
+   "2 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

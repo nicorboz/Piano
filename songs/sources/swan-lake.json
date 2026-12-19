@@ -1,0 +1,36 @@
+{
+ "id": "swan-lake",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/7/21/QmPgMNcBd5ozzUrUffL8ocPSzTA68EPU2UNqG38zbsfY4L.mxl",
+  "title": "Swan Lake Theme - Tchaikovsky",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/3/5964065.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/13/45/QmVTM54gMAEpWeJLUR3XAEBQSh7hSBKsKeCSy2iBTvVCr5.mxl",
+   "title": "Lago dos Cisnes",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/15/50/QmXw1JouGSKb7wd1ypVYQJJn15VXr3gUVHuYQ5qcZt7ne7.mxl",
+   "title": "Swan Lake",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/1/Qmd2f2tQ3UJkzS7WDtSECgfohdGbqXknVZP9v6nsRTWS4S.mxl",
+   "title": "O Lago dos Cisnes",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 27,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "12 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

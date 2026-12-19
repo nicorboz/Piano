@@ -1,0 +1,81 @@
+{
+ "id": "happy-birthday",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/8/19/QmQfBhHcbW96vJcPBUAc2E5U3HJVJzZHG6VWtWx2TVM6NH.mxl",
+  "title": "Happy Birthday To You!",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/9/1785771.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/13/49/QmVVc3yMBDb9gwan7fgb9Xb3Zmf53JR66zxLnUEaPiaDBq.mxl",
+   "title": "Happy Birthday for Trumpet with fingering",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/48/QmUvUCo4QAf6wLMjG1MUECeKrLjS8PUQdvNGwmTgkRhh8a.mxl",
+   "title": "Happy Birthday to You - Jazz version",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/45/QmcTcTmTK2E7BJN8oLnPJsTvzvy3rEDEmR3esm6ePBKHKt.mxl",
+   "title": "Happy Birthday",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/8/28/QmQkvS9eSiuNbhUfd3g2c2UPDkpmsBwZ1gaTMPW5r477Q6.mxl",
+   "title": "Happy Birthday Level 5 for Piano",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/32/QmdMqvfKA52o7iAzCeAR2T92vioFJ7FRNGQ5g2TZBbQStY.mxl",
+   "title": "Joyeux anniversaire",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/24/QmXH6SqYKtcGyuPomKQitqZgh8unPypXXMvXHuXapgSHLR.mxl",
+   "title": "Happy Birthday/Paljon onnea vaan!",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/49/QmbVDLKjmtAqCoc1TNjgtASz7Bi8gXfSt8i6Mmowhjqi1C.mxl",
+   "title": "Happy Birthday",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/2/16/QmcDUajSP2aqEnTjVryPrkoAZ3v4ngSG7Tdh46XacRzGAz.mxl",
+   "title": "Happy Birthday to You",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/33/QmPnGQmTf7zpRR115YYqfyyvNVAbkeAKWz7AqsNvVgyPF6.mxl",
+   "title": "happy birthday",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/8/Qmd9K9t8aVjac16GRbw6Ax7TBqRuF5aVofSY3A6BzS3dem.mxl",
+   "title": "Happy Birthday",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/16/5/QmY6qMN8ut1jUxUYgUghva92r1F4MDtTzUGqRHEtDyXSsy.mxl",
+   "title": "Happy Birthday to You",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/16/48/QmYvZ7F7inUbgNaMobqrjcE2RnRZFWAnhW9Sf69dtri7Fe.mxl",
+   "title": "Happy Birthday To You",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 36,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "1 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

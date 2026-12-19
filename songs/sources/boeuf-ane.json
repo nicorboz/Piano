@@ -1,0 +1,24 @@
+{
+ "id": "boeuf-ane",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/2/16/QmcDXVY3qwfXt3ystuxAsy8ZryAFHFpHuSeJpTuggmWSHP.mxl",
+  "title": "Entre le boeuf et l'âne gris",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/7/5888934.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/0/41/QmaRjKzBi3AxNrix2JZ3k4gj4FnMgSo1jWe7xXMYLXERE5.mxl",
+   "title": "Entre le boeuf et l'âne gris - Karl Riss (SAH MuseScore)",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 5,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

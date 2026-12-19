@@ -1,0 +1,41 @@
+{
+ "id": "happy-farmer",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/2/11/QmcbcYV5aB4ECgL3B7d1tDjRc2UNCj3Z3HSS7pwcWysSga.mxl",
+  "title": "Happy Farmer (1)",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/3/5120894.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/16/8/QmY9ue63uXA5NWFMW3fGJHJQdpn3mhSByjvwB8NXhX9HSH.mxl",
+   "title": "Happy Farmer (1)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/52/QmSxG52pUXKDJXUpLcrDW5X7yLyQXuzGjK34netmvcHEmg.mxl",
+   "title": "Happy Farmer (2)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/19/QmSfvm2GZnW2PFy2tJQNfChnfTZ7MnkQVGHht2ybN1icPe.mxl",
+   "title": "Happy Farmer (2)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/36/QmTpdgoVk5GJTAAtsAfvJkjqkmWsvU7Aa5Lvsb4zSPvXEh.mxl",
+   "title": "the Happy Farmer",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 8,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "10 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

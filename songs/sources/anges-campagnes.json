@@ -1,0 +1,74 @@
+{
+ "id": "anges-campagnes",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/8/39/QmQQWnGgjHvN3nLtetYXqfANUZVuiUWn8KF7oQ8bq3Nu6y.mxl",
+  "title": "Angels We Have Heard on High",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/7/2627566.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/14/43/QmWSkuMc2XNyFXnrKDcedQpHipXHp1dNxu85wZax7DkCNY.mxl",
+   "title": "Angels We Have Heard On High quartet",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/32/QmdMU3FnNMHt37K4TnPSGULWfnodX3FBMPgEx1bK9VGoBR.mxl",
+   "title": "Angels We Have Heard on High",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/51/QmUW6nmstY5f7WapyPxvNFzoFiUEimHjmcRd3yH5nJ7NUF.mxl",
+   "title": "Angels We Have Heard on High",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/26/QmUjS3QBM4js4vyHjRQwcjLVCYRov7gXGwGvTWHYjWhYtc.mxl",
+   "title": "Angels We Have Heard on High (SATB)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/53/QmUXXU71x2F3NSdY3TJxtbJL7h3ainwbrZFo6WXMTjej6p.mxl",
+   "title": "Angels We Have Heard on High",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/4/32/QmeMuj4qwZa9LXm4SZYbaaHFrW6N5Re1M4meaNyzFrzF3h.mxl",
+   "title": "Angels we have heard on high",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/0/0/Qma1YZhbHM3SPRYonbFonXDjvWFg1zWLKNgYPVLC1bDm79.mxl",
+   "title": "Angels We Have Heard on High",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/17/7/QmZ8ocPiXcPPmiXfsHKsygropXKWUhNUeLfUMJLtmdkx3Q.mxl",
+   "title": "Traditional music - Angels We Have Heard On High",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/35/QmVoPJQ9hjMBgBBZbH6nxkDMLx7xB8FD1xKwzhwVdYZa3r.mxl",
+   "title": "Angeles Cantando Están / Angels We Have Heard On High",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/53/QmVXJ3EzvMGKbBTs4VmmJ93Tj9eBtQM91JqRYtnYLeuVKp.mxl",
+   "title": "Angels We Have Heard on High",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/5/7/Qmf8FJoADesf5pKBK63q4wAL39Pz5HX9wPmYdntphim5N6.mxl",
+   "title": "Angels We Have Heard on High",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 18,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "frere-jacques",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/16/16/QmYDkCdxfewNipNepUXnbvGKp4gxta867ug9Ln31CAESjY.mxl",
+  "title": "Frère Jacques - Canon",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/7/30888.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/1/44/QmbtbrqEAx6LnNiGRyHRX9MNHXQUoFsdATM7SHimFxiQWw.mxl",
+   "title": "Frère Jacques",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/56/QmVzmAVtSCbwK3mAxZfZqNkbgerarHsDoTzfLizxi4ktpi.mxl",
+   "title": "Frère Jacques",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/31/QmWmxyttPytiZENewEqUTkDhz6w9WLrKbPedyDEuVrsn9S.mxl",
+   "title": "[Vietnamese French] Kìa Con BÆám Vàng (Frère Jacques)",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/56/QmUzauiaQAubpnhP62wcrNfBMYARgSNKfrbWvRZTmakpgD.mxl",
+   "title": "Frère Jacques - Brother John - Bruder Jack",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/35/Qmdo9MNZCQHcfZm6jRZcPkLTegbCdHqjHxtQzLD9H49NJj.mxl",
+   "title": "Round: Are You Sleeping?",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/16/19/QmYfdyxjKB7VFT43PY7xjuN3yDR9A2iDndxTLxgopBG9Tc.mxl",
+   "title": "Frère Jacques for Viola",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/30/QmSLMuU8T8ehRpMGmCERYmQRtAAfVj4ArqQzRaa3TFwM1n.mxl",
+   "title": "Frère Jacques - Chanson populaire",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/10/48/QmSvz6rNL5PUtJpfBbtPQxmEBZJCwncmq9hugwUEr48cV3.mxl",
+   "title": "Frère Jacques",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/47/QmSUjFRFuLqz5G5N5r1mvsXUxTKSK7fEtE8kgWk7q3hGFo.mxl",
+   "title": "Frère Jacques",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/43/QmUSXs7PTJbbyfnWAQkTc45RitFSaGRE5vm2JMK4P43ruH.mxl",
+   "title": "Frère Jacques",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/25/QmeiuJ6FyXffhwZXGVAWEDo1LY6HtusY61zuq3RnfJKRVi.mxl",
+   "title": "Frère Jacques",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/8/32/QmQMhNXZKTpVwrmfQ9HyY8QyyGkNRHUKCWFr1MKuWB8Ngu.mxl",
+   "title": "Frere Jacques",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/17/15/QmZdssTQBCy6B2X6qFaud7VWhS7ryfekz4S8vq2KTuWoVQ.mxl",
+   "title": "Tutorial Recorder Frere Jacques",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/39/QmZQsMzKdiruTBXnnhb3Et7jYwTQN2zhyGUv9wUUDAbhip.mxl",
+   "title": "Are you sleeping? - Anonymous (Traditional)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/25/QmTiYvbwr256cWZbCC1q2kPsEBbHPHVrarroF78dYoC1co.mxl",
+   "title": "Frère Jacques",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/18/QmTEgFyojdn1FaqaegKB5sqG4XpBNeYdrmedTUvAmN633u.mxl",
+   "title": "Frere Jacques",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 19,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

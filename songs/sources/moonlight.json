@@ -1,0 +1,23 @@
+{
+ "id": "moonlight",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/13/52/QmVx36T5PcW2K1px8TzG5UBG7Xa53GZUB4AQm2vahQcAga.mxl",
+  "title": "Moonlight Sonata Piano Sonate op.27-2 Mondschein 1st mov.",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/6/4619976.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 9,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 28 demi-tons (> 2 octaves)",
+   "34 déplacements de main trop rapides pour une petite main"
+  ],
+  "warnings": [
+   "23 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

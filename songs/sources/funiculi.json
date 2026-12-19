@@ -1,0 +1,27 @@
+{
+ "id": "funiculi",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/5/29/QmfKykL1PzyMm8pnzQ8Np7vR6GR8RFKuzN6xGD3QBkCD8X.mxl",
+  "title": "Funiculì funiculà Luigi Denza easy violin duet",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/3/5677874.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/11/16/QmTDP6qSVY3d2trWGcrbHVY5iCk8FzYsyR8ytsxJsb5WzW.mxl",
+   "title": "Funiculì Funiculà - Luigi Denza",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 6,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "11 notes différentes (version facile : 5 à 8 visées)",
+   "2 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

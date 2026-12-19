@@ -1,0 +1,23 @@
+{
+ "id": "sleeping-beauty",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/8/48/QmQviN9LjzjSEPyajCxMyC23AMqx47WshcjrGdxAJcjpxv.mxl",
+  "title": "Tchaikovsky Sleeping Beauty Waltz (Working in Progress)",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/6/5915557.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 2,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 29 demi-tons (> 2 octaves)",
+   "11 déplacements de main trop rapides pour une petite main"
+  ],
+  "warnings": [
+   "22 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

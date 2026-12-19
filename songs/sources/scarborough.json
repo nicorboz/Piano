@@ -1,0 +1,56 @@
+{
+ "id": "scarborough",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/15/20/QmXFZ27EswDMV3bLbQtZeDdWHoP6hpfhvzn78dQP32GGXk.mxl",
+  "title": "Scarborough Fair",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/3/5078327.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/17/3/QmZ4awSS5YtdkbB3SQZkDeMiHa3nZeCTjVsdZV8bU8jXEA.mxl",
+   "title": "Scarborough Fair (Ocarina)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/27/QmTJENYHPL17Yj2pnVcVmdeMC43hVHWP9Vb5sC47i579Ya.mxl",
+   "title": "Scarborough Fair",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/32/QmbMhtc8jG9pU1QWt7AUKBV1E6bx9gHGgiEb1Xckg1M4K8.mxl",
+   "title": "Traditional music - Scarborough Fair",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/1/20/QmbF3PeUcRACn61LjhxXin8BZr2s1fiEnxjvCNiprKs4AW.mxl",
+   "title": "Scarborough fair",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/22/QmbGfCQu2CdXqiLWCVa5e4egPh5evVzff4nA3k2DjTxwEG.mxl",
+   "title": "Scarborough Fair",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/43/QmQSoBTade4gTXS26hseJJnoKqCjkF65QemJZVGNw3u9tt.mxl",
+   "title": "Scarborough Fair",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/5/24/QmfHcYXuYr3nHGY9A6HAhNsDtopR4UuP9TvohWzTmAJX2J.mxl",
+   "title": "Scarborough Fair",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 23,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

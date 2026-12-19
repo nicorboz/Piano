@@ -1,0 +1,32 @@
+{
+ "id": "pop-weasel",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/0/24/QmaHkHFH9vVnXsPqJPcjRzKAza2axnejjx8kHFwdgodF1z.mxl",
+  "title": "POP GOES THE WEASEL -- Reel -- Original Tune",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/1/4838477.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/3/2/Qmd3hdWS5bBNf9dPd4HxV3QP8gs8j8LGhfKDnG17Eabetx.mxl",
+   "title": "Pop Goes The Weasel. FTB.039",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/42/QmQs3aUTfB8vFrPnJ6D6uggngcAyQG6zqg4GYKevSk56EF.mxl",
+   "title": "Pop Goes the Weasel",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 24,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)",
+   "2 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

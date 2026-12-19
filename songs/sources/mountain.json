@@ -1,0 +1,51 @@
+{
+ "id": "mountain",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/2/44/QmctPpv6TmEKzeUo2BjBCVr7pQ67kDmvNB8YRbtJjxS87b.mxl",
+  "title": "Anonymous - She'll Be Coming 'Round the Mountain",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/0/4865856.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/7/4/QmP5d636xmLgvRyb9puWn8z9KTK4NbxKNLmK7EgPJEv1Jb.mxl",
+   "title": "Anonymous - She'll Be Coming 'Round the Mountain",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/2/Qmd3QqpPW8fnwbUyJP4WFdGmAYDmZzBRoxSsgvNhsrYre4.mxl",
+   "title": "She'll be coming round the mountain",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/10/QmRA2GGPP2pkzBHViR9pRstrJTGJknGJMvBfzqzNz1sQRh.mxl",
+   "title": "She'll be coming round the mountain (musicaviva)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/6/Qma71GQth1QUN8TiGFMMqp5uFGJo2UY3ysDbh5VCXvT1ES.mxl",
+   "title": "She'll be coming round the mountain",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/31/QmammuXBhYGJGJUMSurzb8P9HVntu26Ye6PkLtfDmd94zP.mxl",
+   "title": "She'll be coming round the mountain (musicaviva)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/27/QmaJUcg2K4eDA2qCTh3WM4RMy6M9FN4ZdUW8n9kS366WKL.mxl",
+   "title": "She'll be coming round the mountain",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 12,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

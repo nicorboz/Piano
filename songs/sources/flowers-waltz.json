@@ -1,0 +1,22 @@
+{
+ "id": "flowers-waltz",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/11/46/QmTunuosxWyNrjohVnu9zCHaW8giqqoDVNhxCQsDmEct5U.mxl",
+  "title": "Waltz of the flowers",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/8/3090831.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 1,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 31 demi-tons (> 2 octaves)"
+  ],
+  "warnings": [
+   "18 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

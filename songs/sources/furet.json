@@ -1,0 +1,18 @@
+{
+ "id": "furet",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/7/48/QmPvMJSPWMeAx4hWhzHRovZNm5Mu4Hmgg4QL62KfyDwnwU.mxl",
+  "title": "Le furet",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/0/5007438.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 2,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

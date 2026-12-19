@@ -1,0 +1,39 @@
+{
+ "id": "my-bonnie",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/15/5/QmX6TyCWmytdQU2Ua6ccSLEnfgNZ7ZBjkmkHvi1nU15WVR.mxl",
+  "title": "My Bony Is Over The Ocean",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/2/5792996.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/16/54/QmYyUHe3bF6HegdynD4TAB6gCVQsKwXX2hzWEpZ5VaWpbK.mxl",
+   "title": "My Bonnie Lies Over the Ocean",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/12/QmSBSaBp3SAdz4gTHDLFVYNFvxEmyqzx23MhHxXntE8F33.mxl",
+   "title": "My Bonnie Lies Over the Ocean",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/9/3/QmR41Zpd2vDKaPp7xH61QaHr2BHrXwfACaysEvyyEfgDop.mxl",
+   "title": "My Bonnie DX - Disneyland Fun",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/5/6/Qmf71MKmjSfeQTj8dTB4mwpgU94TtWiwdbDg6eWHnvE11c.mxl",
+   "title": "My Bonnie",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 16,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

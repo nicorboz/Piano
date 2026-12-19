@@ -1,0 +1,24 @@
+{
+ "id": "lorraine",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/7/46/QmPujJPcwaJZw5ZvNUsS4fYwd1u4uN8tWgV1f4u6nMSEe8.mxl",
+  "title": "En passant par la Lorraine",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/3/4815601.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/10/44/QmStNtDvtHym8edZrTpsqRVjrUuo4RzanVii5MJJfWnkSf.mxl",
+   "title": "Traditional music - En passant par la Lorraine",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 2,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

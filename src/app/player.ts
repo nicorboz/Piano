@@ -1,7 +1,8 @@
-import { AudioEngine } from '../audio/engine';
+import type { AudioEngine } from '../audio/engine';
+import { unlockAudio } from './audio';
 import { chooseRange, followWindow, layoutKeyboard, whiteCount, type KeyRange } from '../core/layout/keyboard';
 import type { Palette } from '../core/music/colors';
-import { songRange, songEnd, type Note, type Song } from '../core/music/song';
+import { beatsPerBar, songRange, songEnd, type Note, type Song } from '../core/music/song';
 import { Scheduler } from '../core/scheduler/scheduler';
 import { musicalBeatAt } from '../core/transport/plan';
 import { encoreBeat, makePlan, phraseIndexAt, resumeBeat, type Selection } from '../core/transport/policy';
@@ -12,7 +13,6 @@ import { TouchKeyboardSource } from '../input/touchKeyboard';
 import { Renderer } from '../render/renderer';
 import { setUi, useUi } from '../ui/store';
 
-const SAMPLES_URL = `${import.meta.env.BASE_URL}samples/piano/`;
 /** Largeur minimale d'une touche blanche (cahier des charges : 60 px sur iPad). */
 const MIN_KEY = 60;
 /** Au-delà, les touches deviennent trop larges : on ajoute des touches autour. */
@@ -59,14 +59,28 @@ export class Player {
   /** Journal des notes jouées par l'enfant (utilisé par les tests ; servira à l'évaluation). */
   readonly inputLog: NoteInputEvent[] = [];
 
-  constructor(song: Song) {
+  constructor(song: Song, engine: AudioEngine | null = null) {
     this.song = song;
     this.notes = [...song.notes].sort((a, b) => a.start - b.start);
     const r = songRange(song);
     this.fullRange = chooseRange(r.min, r.max, 13, 19);
     this.range = this.fullRange;
-    const ui = useUi.getState();
-    this.selection = { phrases: ui.loop };
+    // Nouveau morceau : on repart de la première phrase, à l'arrêt.
+    setUi({ loop: { from: 0, to: 0 }, currentPhrase: 0, playing: false });
+    this.selection = { phrases: { from: 0, to: 0 } };
+    if (engine) {
+      this.engine = engine;
+      this.setupTransport();
+    }
+  }
+
+  /** Le moteur audio est partagé entre les morceaux : chargé une seule fois. */
+  private setupTransport(): void {
+    const engine = this.engine!;
+    this.transport = new Transport(this.clock, { bpm: this.song.bpm, speed: useUi.getState().speed });
+    this.scheduler = new Scheduler(this.transport, engine, { beatsPerBar: beatsPerBar(this.song), notes: this.notes });
+    this.scheduler.metronome = useUi.getState().metronome;
+    this.watchContext();
   }
 
   private clock = (): number => this.engine?.ctx.currentTime ?? 0;
@@ -78,28 +92,8 @@ export class Player {
       await this.wakeAudio();
       return;
     }
-    setUi({ phase: 'loading', loadProgress: 0 });
-    const engine = new AudioEngine();
-    this.engine = engine;
-    const ctx = engine.ctx as AudioContext;
-    // iOS : reprendre le contexte dans le geste, et jouer un son muet pour déverrouiller la sortie.
-    void ctx.resume();
-    const b = ctx.createBuffer(1, 1, ctx.sampleRate);
-    const s = ctx.createBufferSource();
-    s.buffer = b;
-    s.connect(ctx.destination);
-    s.start();
-    try {
-      await engine.load(SAMPLES_URL, (d, t) => setUi({ loadProgress: d / t }));
-    } catch (e) {
-      setUi({ phase: 'error', errorMessage: 'Le son du piano ne se charge pas. Vérifie la connexion puis recharge la page.' });
-      throw e;
-    }
-    this.transport = new Transport(this.clock, { bpm: this.song.bpm, speed: useUi.getState().speed });
-    this.scheduler = new Scheduler(this.transport, engine, { beatsPerBar: 4, notes: this.notes });
-    this.scheduler.metronome = useUi.getState().metronome;
-    this.watchContext();
-    setUi({ phase: 'ready' });
+    this.engine = await unlockAudio();
+    this.setupTransport();
   }
 
   private watchContext(): void {
@@ -188,6 +182,15 @@ export class Player {
     this.ticker.stop();
     for (const c of this.cleanups.splice(0)) c();
     this.transport?.stop();
+    this.releaseAllLive();
+    setUi({ playing: false });
+  }
+
+  /** Quitte définitivement ce morceau (retour au répertoire). */
+  dispose(): void {
+    this.unmount();
+    this.scheduler?.dispose();
+    this.scheduler = null;
   }
 
   private layout(): void {

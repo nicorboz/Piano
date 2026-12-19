@@ -1,0 +1,23 @@
+{
+ "id": "hungarian-5",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/17/0/QmZ1qBZMSQgS2kxTEPFhG8vgskcJMtMCPd7umwvjjCDgP4.mxl",
+  "title": "Hungarian Dance No 5 in F Minor",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/1/6170806.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 7,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 36 demi-tons (> 2 octaves)"
+  ],
+  "warnings": [
+   "27 notes différentes (version facile : 5 à 8 visées)",
+   "1 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

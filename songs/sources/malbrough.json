@@ -1,0 +1,24 @@
+{
+ "id": "malbrough",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/2/12/QmcBBe78tdk6PM21vtEoMzAE3BFe2hg7C1WwjNPuGic5MH.mxl",
+  "title": "Traditional music - Marche du roi Malbrouck",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/6/4926759.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/6/51/QmNW5h1175ZSME56kv4rMSuPTrUU4RD2YGbWsyUNhqoFwe.mxl",
+   "title": "Traditional music - Marche du roi Malbrouck",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 3,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

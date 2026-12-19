@@ -1,0 +1,20 @@
+{
+ "id": "sakura",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/8/6/QmQ7qBDzkUc3NPh3qHQA3qNMFkDutS4wziR1bYEgCzohJ2.mxl",
+  "title": "Cardcaptor Sakura: Sakura no Theme II for Trumpet",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/5/5646226.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 2,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "21 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "id": "ave-maria-schubert",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/1/0/Qmb17FGEp1ncbesjvZ2a71HNGEDPxr7YewCeispRvdfmqa.mxl",
+  "title": "Franz Schubert - Ave Maria Op. 52 No. 6 D 839 (Ellens Gesang. III. Hymne an die Jungfrau - Ellen's song III. Hymn to the Virgin) or (Ellens dritter Gesang - Ellen's third song))",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/5/5766926.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 2,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "11 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

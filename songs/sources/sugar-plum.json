@@ -1,0 +1,26 @@
+{
+ "id": "sugar-plum",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/1/30/QmbLA2MYy2uysM4pm2Thqvz9rCKd6w2B8hDhFtnpifxERN.mxl",
+  "title": "Casse-Noisette Danse de la Fée Dragée",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/4/36758.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/12/15/QmUd4NSBYeDAJ5p1duaEq1BM7RFKjmHY6BwUHfk8gm5SUS.mxl",
+   "title": "Dance of the Sugar Plum Fairy",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 10,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "19 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

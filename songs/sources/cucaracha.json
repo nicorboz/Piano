@@ -1,0 +1,20 @@
+{
+ "id": "cucaracha",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/13/43/QmVSvam9PMg6KJF2yJM7hBcobDXcLXUqViAiUK33v8Q54Y.mxl",
+  "title": "La Cucaracha",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/4/5552322.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 5,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "11 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "kalinka",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/3/3/Qmd4AEFJfYwUf5GfBxHX9SDGwtgCXkaDqV3XndA46jQbiM.mxl",
+  "title": "Kalinka",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/5/4967457.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/4/4/Qme5hDc1zPaE2LMzafq1pMGUepgYSgf3GCVW5RMV5b8wbr.mxl",
+   "title": "Kalinka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/19/Qmaf8f4eXBk46u1vJNQFKxvspDdVfsSUZUDbwbxfLnS4MZ.mxl",
+   "title": "Kalinka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/48/QmXvJAqPSFc2QR8KTyijNqZqxdWr4rxTaTd2Z48MFmuf2e.mxl",
+   "title": "Kalinka",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 7,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)",
+   "1 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

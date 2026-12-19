@@ -1,0 +1,114 @@
+{
+ "id": "ode-joie",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/2/30/QmcLCVKnCS7Yab3nebQWQ3XA98UcSxjgJwKeUDDtgo2cYU.mxl",
+  "title": "Ode to Joy",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/7/4809159.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/16/30/QmYLujmiUZXfVaKgu2EjF2xA6wqGBrRZbRRaee32562scp.mxl",
+   "title": "Ode an die Freude",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/16/31/QmYmKLZmXbbm8Vborz1t775oLiAGbx89KUYtuxadgNj76S.mxl",
+   "title": "ode to joy trumpet and piano version",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/17/56/QmZznKh1acKLzwvctXfGpZ2h9uYbZyGCNjAAfPNbc6SzrR.mxl",
+   "title": "Ode an die Freude",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/2/52/QmcxrRZYLVpYE14B9tn6dLfhDUNn3ky8DeytX5XHhiWt5A.mxl",
+   "title": "Ode to Joy beginner strings arrangement",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/39/QmbQU5prRvrgjHpRKKBv1kLoJ5YvevjdympbzTKLUjjJz5.mxl",
+   "title": "Ode to Joy",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/2/30/QmcLHToNYfgwTCAUJM9CQ58ZNVCAWg3XGK5iF7bRWyioaZ.mxl",
+   "title": "Ode to Joy Bass Line",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/6/Qmc7RShoqv2UCa4Sm7n1ghUh2RkkD2WbxnGnxMtPZPw9nV.mxl",
+   "title": "Ode to Joy Harmonization",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/46/QmWuqDFxkZM5GFNZoJeYuzeCk9oDehKZ5CYMudCP3k74U4.mxl",
+   "title": "Ode to Joy",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/27/QmWJXuGQZr1NJBx4fRPFav7acaemB8heDJ3x8r6dnEYG3L.mxl",
+   "title": "Ode To Joy",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/16/25/QmYiBRskHzU4ZidFUiuihRZ6fbtnCvxFVszvn3ym5cT1Pj.mxl",
+   "title": "Ode to Joy",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/36/QmSpjX1VJZifN18zmCbhrdQGJVSwXuBx4h5kWa9SvcU9t4.mxl",
+   "title": "Ode an die Freude",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/17/QmUeMgZA8xTxNHs1MY2ZPenNAtFvREK1B8qAuNs89myPWp.mxl",
+   "title": "Ode to Joy",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/33/QmRnGBQS5vGuxfQEs3uaFUXhB1NXrjTc7dnpsdW2uwY6vn.mxl",
+   "title": "beethoven ode to joy",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/11/27/QmTJHYoSJXmdjpHaLsLkYAi8ykEwt42TeBB6DZQRNuHq8j.mxl",
+   "title": "Ode to Joy",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/38/QmVq1daDmRuBoAL28k9cAEYkuWaUrGeysJtFqU1pJ4yQEM.mxl",
+   "title": "Ode to Joy",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/49/QmVV6qsRSLj8hfbZvGtzJA2ZpuSdgpPVt3kLoQhVXeSwJc.mxl",
+   "title": "Ode to Joy bien",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/15/11/QmXb9DDqS6sXJcv1rBLDtzQkYZKDtkppTTPEM3Q6E1k7Dw.mxl",
+   "title": "Joyful Joyful We Adore Thee - Ode To Joy Ludwig van Beethoven",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/51/QmXWBURe48nbNXaFgz4Fhuv3p43nvqukyGufkYujjmFoCZ.mxl",
+   "title": "Ode To Joy",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/9/QmXa4xixopTG1f7Q96UL1KU7skUQtk25XnNjXS61QbAZy5.mxl",
+   "title": "Ode to Joy",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 33,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

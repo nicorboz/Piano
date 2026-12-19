@@ -1,0 +1,26 @@
+{
+ "id": "spring",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/5/30/QmfLht8FL6kYJaLTk6U3jVq6vCLR5yibcPcfQ1G7vNck8W.mxl",
+  "title": "VIVALDI La Primavera",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/7/6024621.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/9/22/QmRGekqdmK9cx6YXm4p36AzcmN19nvAzyNNWiAD3jmiKHm.mxl",
+   "title": "Vivaldi Spring - Simple Arrangement",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 6,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "4 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

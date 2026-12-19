@@ -1,0 +1,34 @@
+{
+ "id": "turkish-march",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/7/26/QmPjzDfiZfzmrJ4csH5zyJHE7zfKSgfZud7MiJiPCvRMoX.mxl",
+  "title": "Turkish March",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/6/4584477.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/7/45/QmPTenxjan8sGsQqE7WXGskLiTyLE2dmjYVssoosicobV9.mxl",
+   "title": "Turkish March",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/52/QmTx9roUyf5jaUTsamc2YX7a42e7A4BEciUVwB1qhktgU6.mxl",
+   "title": "Turkish March. JClw.05",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/3/QmX49rEvgGyvyCRAKSM87DRwcLtRyUvAZawoJDnbBhobSj.mxl",
+   "title": "Turkish March. JBut.988",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 21,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

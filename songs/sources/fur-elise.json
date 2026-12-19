@@ -1,0 +1,29 @@
+{
+ "id": "fur-elise",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/1/18/QmbErPkk1PQFcFAYN8Uiz6aBMihNLDfmjfrAYAoZ7sNJFm.mxl",
+  "title": "Für Elise - Beethoven",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/5/4065756.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/0/57/QmaZKMa4PZSSZ1n78od4X7FkMqqb4kg9KmDP1SNCnWfRmN.mxl",
+   "title": "Ludwig van Beethoven - F\\ur Elise",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 9,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 31 demi-tons (> 2 octaves)",
+   "35 déplacements de main trop rapides pour une petite main"
+  ],
+  "warnings": [
+   "27 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

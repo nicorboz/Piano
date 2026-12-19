@@ -9,7 +9,7 @@ declare global {
 }
 
 async function start(page: Page) {
-  await page.goto('/?test');
+  await page.goto('/?test&song=au-clair-de-la-lune');
   await page.getByTestId('start').click();
   await page.waitForFunction(() => window.__piano?.transport && window.__pianoLib, null, { timeout: 30_000 });
   await expect(page.getByTestId('start')).toHaveCount(0);

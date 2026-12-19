@@ -1,0 +1,46 @@
+{
+ "id": "carol-bells",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/7/34/QmPNrCR8xoCTKvFg1VWd4qaMUWz63CSNr85PpE5fk29Hdg.mxl",
+  "title": "Carol of the Bells",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/8/5846762.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/1/22/QmbGmSArjVP9iaAw4HjSdd8hsBR63nZR6jBSbMr5opfgGN.mxl",
+   "title": "ÐÐµÐÑÐÐº (Shchedryk) / (Carol of the bells)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/17/10/QmZA8HjH7HroRoy4NJFRAx8eGqUZyY8n4E9p98tjTQeed9.mxl",
+   "title": "Carol of the Bells (SAT)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/11/QmUbr4PpLQYx5HKeGCm1iUizghCtSNDASdXK3RJkoi3NoS.mxl",
+   "title": "Carol of the Bells",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/50/QmbwLJCU4cmrM8ABLy9kHAQWrMfGTugFLEF7Th76PhgLAK.mxl",
+   "title": "Clopotel de Craciun",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/26/Qmcjv5C9TwPVQ9iQJ2rUMAoev8f1WLv3eDXJUeaNfy5zek.mxl",
+   "title": "Carol of the Bells",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 37,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "11 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

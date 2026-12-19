@@ -1,0 +1,24 @@
+{
+ "id": "skip-lou",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/14/37/QmWPJXbWDnw3FAsKjGLj9E1N46jUsvChbDE58iQUruvdc2.mxl",
+  "title": "Skip To My Lou",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/7/5094546.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/5/6/Qmf7obEaYbCjnU6C4pLHxBwuUyenA58h1WehMNGTH9TMqd.mxl",
+   "title": "Skip To My Lou (003)",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 5,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

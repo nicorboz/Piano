@@ -1,0 +1,34 @@
+{
+ "id": "jesu-joy",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/7/18/QmPEziFAstfbaugSLiNRccFCUK9BvFNiybxhLGtgE9pw1P.mxl",
+  "title": "Jesu Joy of Man's Desiring - Jesus Bleibet Meine Freude - Herz und Mind und Tat und Lieben",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/8/6379773.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/4/45/QmeTWhNmpGNtrk8JLYLzPZ6bzhZNmeEKtCndbx5gu3dp9V.mxl",
+   "title": "Jesus Bleibet meine Freude",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/4/QmP5gYBW2PF4b81fjC2EoqQSVDXttVachpszaBNv9acMW5.mxl",
+   "title": "Cantata 147 Jesus Bleibet Meine Freude Johann Sebastian Bach",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/20/QmPFkQ7dfSKZzvxVuCQXD1x6FWFfv8q2JGk6RRokrwvJdN.mxl",
+   "title": "Jesu bleibet meine Freude",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 12,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

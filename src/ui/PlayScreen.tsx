@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Player } from '../app/player';
 import { MAX_SPEED, MIN_SPEED } from '../core/transport/transport';
-import { BirdIcon, EncoreIcon, LoopIcon, MenuIcon, PauseIcon, PlayIcon, RabbitIcon, TurtleIcon } from './icons';
+import { BirdIcon, EncoreIcon, GridIcon, LoopIcon, MenuIcon, PauseIcon, PlayIcon, RabbitIcon, TurtleIcon } from './icons';
 import { useUi } from './store';
 
-export function PlayScreen({ player }: { player: Player }) {
+export function PlayScreen({ player, onBack }: { player: Player; onBack: () => void }) {
   const notesRef = useRef<HTMLCanvasElement>(null);
   const keysRef = useRef<HTMLCanvasElement>(null);
   const markerRef = useRef<HTMLDivElement>(null);
@@ -17,10 +17,10 @@ export function PlayScreen({ player }: { player: Player }) {
   const compact = useCompact();
 
   return (
-    <div className="absolute inset-0 flex flex-col bg-night">
-      <ControlBar player={player} compact={compact} frise={<Frise player={player} markerRef={markerRef} compact />} />
+    <div className="safe-top absolute inset-0 flex flex-col bg-night">
+      <ControlBar player={player} compact={compact} onBack={onBack} frise={<Frise player={player} markerRef={markerRef} compact />} />
       {!compact && <Frise player={player} markerRef={markerRef} compact={false} />}
-      <canvas ref={notesRef} className="block w-full min-h-0 flex-1" aria-hidden="true" />
+      <canvas ref={notesRef} className="block w-full min-h-0 flex-1 touch-none" aria-hidden="true" />
       {/* Bande de feutre, comme sur un vrai piano. */}
       <div className="h-2.5 shrink-0 bg-felt shadow-[0_2px_0_rgb(0_0_0/0.5)]" />
       <div className="safe-bottom shrink-0 bg-[#05070d]" style={{ height: '40%' }}>
@@ -50,13 +50,22 @@ function useCompact(): boolean {
   return compact;
 }
 
-function ControlBar({ player, compact, frise }: { player: Player; compact: boolean; frise: ReactNode }) {
+function ControlBar({ player, compact, onBack, frise }: { player: Player; compact: boolean; onBack: () => void; frise: ReactNode }) {
   const playing = useUi((s) => s.playing);
   const speed = useUi((s) => s.speed);
   const icon = compact ? 30 : 36;
 
   return (
     <div className={`safe-x flex shrink-0 items-center ${compact ? 'h-[68px] gap-1.5 pt-2' : 'h-[96px] gap-3 pt-3'}`}>
+      <button
+        type="button"
+        className="paper-btn flex size-[56px] shrink-0 items-center justify-center rounded-2xl bg-night-2 text-paper"
+        aria-label="Retour aux morceaux"
+        data-testid="back"
+        onClick={onBack}
+      >
+        <GridIcon size={28} />
+      </button>
       <button
         type="button"
         className={`paper-btn flex shrink-0 items-center justify-center rounded-full bg-coral text-ink ${compact ? 'size-[56px]' : 'size-[76px]'}`}

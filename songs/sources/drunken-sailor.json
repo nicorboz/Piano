@@ -1,0 +1,61 @@
+{
+ "id": "drunken-sailor",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/1/50/QmbwWjJigy8rWMyc9gadZfK7DoJknVd1AeWtfbxU9furiU.mxl",
+  "title": "Anonymous - Drunken Sailor",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/2/5042411.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/0/8/Qma9jeHeaWbMDfvD9GoVMDGcNukia1Ui222JM1wxqn3m8o.mxl",
+   "title": "What shall we do with the drunken sailor",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/15/55/QmXYkKjo2ffzYiqfEhktUvSgN3Ka7Lc5WjegbpuGKqBf6p.mxl",
+   "title": "The drunken sailor Cello 2 voices",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/34/QmcNqJYUXCqnY79EqGXQzwFsZnR35nur1YsnVCrrC1HQh1.mxl",
+   "title": "Drunken Sailor Stand Tune",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/31/QmWmJpnJtkdbxExbPP88vRPMzgBL4BLgfFUjFpGEAhGw1z.mxl",
+   "title": "Traditional music - the Drunken Sailor",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/28/QmSkaDgN411BBSW5bprDcy6FTCEn2HFCFxtkQpgNU64si2.mxl",
+   "title": "What shall we do with the drunken sailor",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/8/QmS97kS2fo8tzts47CKeeyyewoxh15sThE8baSxntJmn2D.mxl",
+   "title": "What shall we do with a drunken sailor?",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/24/QmRHGwinjphqrLyDpHR8hm2P1qQYh1ZFPti7WNJqNp9Nd5.mxl",
+   "title": "Traditional music - Drunken Sailor",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/14/QmaCa9crcUrZu1Zh2Vjase9rKUcHidwZoFDoEScpbWxeZb.mxl",
+   "title": "Traditional music - the Drunken Sailor",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 33,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

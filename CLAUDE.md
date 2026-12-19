@@ -23,7 +23,11 @@ Cahier des charges complet : fourni par le parent dans la conversation (étapes 
 - `src/render/renderer.ts` : Canvas 2D, notes qui tombent + clavier, une image par rAF, aucun rendu React.
 - `src/app/player.ts` : relie tout ; met à jour le store Zustand (`src/ui/store.ts`) seulement sur événement.
 - `src/ui/` : écrans React + Tailwind v4.
-- `src/songs/` : morceaux (étape 1 : écrits en TS via `parseVoice` ; étape 4 : JSON importés et validés).
+- `src/songs/` : catalogue des 100 titres, chargement des JSON (`library.ts`), avis du parent (localStorage).
+- `src/core/import/` : MusicXML → mélodie (reprises, liaisons), recoupement entre partitions, arrangement facile (transposition, phrases, doigtés).
+- `scripts/songs/` : import PDMX. `pdmx_search.py` (titres → hits.json), `build.ts` (→ public/songs, songs/sources, MORCEAUX.md, CREDITS.md),
+  `dump.ts` (relecture note à note), `review.json` (verdicts de relecture ; « source vérifiée » exige consensus + relecture ok).
+- `src/app/audio.ts` : moteur audio unique, chargé une fois au premier toucher, partagé par tous les morceaux.
 
 ## Règles
 - Une seule horloge : `AudioContext.currentTime`. Le Worker/timer ne fait que réveiller le planificateur.
@@ -36,6 +40,7 @@ Cahier des charges complet : fourni par le parent dans la conversation (étapes 
 - Accès de test : `?test` dans l'URL expose `window.__piano` et `window.__pianoLib`. Rien sinon.
 
 ## Décisions
+- Visibilité enfant : « source vérifiée » sauf si le parent marque « à corriger » ; « à écouter » seulement après « juste ».
 - Hébergement : GitHub Pages via `.github/workflows/deploy.yml` (push sur main).
 - Un seul profil pour l'instant ; prévoir un identifiant de profil dans le modèle de données (étape 2).
 - Vitesse : pas de time-stretch nécessaire, chaque note est un échantillon déclenché → hauteur inchangée.

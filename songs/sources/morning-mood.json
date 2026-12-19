@@ -1,0 +1,23 @@
+{
+ "id": "morning-mood",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/0/35/QmaoTg2HDUBohMRFjjDrmGJGmo9HzEa76VoKEx4oZnYNH3.mxl",
+  "title": "Morning Mood - Violin Adaptation",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/3/5886802.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 2,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 34 demi-tons (> 2 octaves)",
+   "5 déplacements de main trop rapides pour une petite main"
+  ],
+  "warnings": [
+   "33 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

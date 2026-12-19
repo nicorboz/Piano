@@ -1,0 +1,18 @@
+{
+ "id": "marches-palais",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/3/51/QmdWZvTLku3QZspfqrP3oyWjndwkpy5mg7z7j5aH82Rcac.mxl",
+  "title": "Aux marches du palais",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/2/4821776.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 2,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

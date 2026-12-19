@@ -125,3 +125,33 @@ export function SpeakerIcon({ size = 56, className, body = '#ffd84a', wave = '#f
     </svg>
   );
 }
+
+/** Retour au répertoire : quatre petites cartes. */
+export function GridIcon({ size = 30, className }: P) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 30 30" className={className} aria-hidden="true">
+      <rect x="4" y="4" width="9.5" height="9.5" rx="2.5" fill="currentColor" />
+      <rect x="16.5" y="4" width="9.5" height="9.5" rx="2.5" fill="currentColor" />
+      <rect x="4" y="16.5" width="9.5" height="9.5" rx="2.5" fill="currentColor" />
+      <rect x="16.5" y="16.5" width="9.5" height="9.5" rx="2.5" fill="currentColor" />
+    </svg>
+  );
+}
+
+/** Croche, pour la difficulté (une par niveau). */
+export function NoteIcon({ size = 22, className, filled = true }: P & { filled?: boolean }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" className={className} aria-hidden="true">
+      <ellipse cx="9" cy="18" rx="5" ry="4" transform="rotate(-20 9 18)" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" />
+      <path d="M13.5 17V3.5c3 1.5 5.5 3 6 6.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+export function CheckIcon({ size = 26, className }: P) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 26 26" className={className} aria-hidden="true">
+      <path d="M5 13.5l5 5L21 7" fill="none" stroke="currentColor" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
