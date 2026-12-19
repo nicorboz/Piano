@@ -1,0 +1,41 @@
+{
+ "id": "wedding-march",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/1/4/Qmb57R8ENb7jAMVg4Jq4sXRMV9F886AFcUGpnqA4mi17iJ.mxl",
+  "title": "Bobover Wedding March",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/7/4677322.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/16/13/QmYcgpq7KzBgnQuZP9JwWSuFWfuUgcDdu9WMDwnP4kFuc7.mxl",
+   "title": "Bobover Wedding March",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/37/QmUPMPc4QQmof9UZPqNhQKrKyUEmzK2vy9PKmNPnhb5qUd.mxl",
+   "title": "Bobover Wedding March (C)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/27/QmRJxmqqubVdBw2T2bNqo8CaHLTSpWjsBzbEiyvNswrVLG.mxl",
+   "title": "Bobover Wedding March (E)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/30/QmTLMeEdVGkvH4TD3dNmfVBupkE2GHJbs2vE2UVQ7qkQuu.mxl",
+   "title": "Bobover Wedding March",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 22,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

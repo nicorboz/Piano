@@ -1,0 +1,34 @@
+{
+ "id": "il-est-ne",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/9/47/QmRU5jk3jSihBJFRtzFJE13Az3jfErV3ybn5uumjkNfD7v.mxl",
+  "title": "'t Is geboren SOPRAAN",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/2/5907646.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/5/20/QmfFqHYSSaikEfvsDk7rmR7UKPLX9yUQ7DuLdpRN6L8fUQ.mxl",
+   "title": "il est ne le divin enfant--DP-SATB",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/39/QmcQjGaP8BDvRr3AiMZYXhU58xPPpJbkF6RHuzwLV2DgKx.mxl",
+   "title": "Il Est Né Le Divin Enfant",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/25/QmQiZgQBTfgoybsmX4UkjrTTwWjiDRn3fWHGBHMkZWXacu.mxl",
+   "title": "Il est neÌ le divin enfant",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 10,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

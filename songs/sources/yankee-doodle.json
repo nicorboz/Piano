@@ -1,0 +1,81 @@
+{
+ "id": "yankee-doodle",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/14/23/QmWhggti1rnkVcm2Le3Lcnk7ZEGGF5j8xp3wd4gPu4AA2i.mxl",
+  "title": "Yankee Doodle",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/2/4652689.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/11/9/QmTa7YTepiTQEhLAhtQAVJjTCEVxC2rQVQ9Sd33k8NZK1p.mxl",
+   "title": "Yankee Doodle",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/13/QmccbCxoaZ85qjhuU3fXD4jHmUrACgsoNrwZY4xdVGRP6b.mxl",
+   "title": "Yankee Doodle",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/12/QmPBajwCjqiTQVt6Xmz5AwaK5V5sSz1xhwAnbu9uPJTEcN.mxl",
+   "title": "Yankee Doodle +",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/15/QmUdsWQ5MS2B6d83Hq6o8vKFbf1KEaAyihrfZJqz5K1Hpm.mxl",
+   "title": "Yankee Doodle",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/4/QmR5yU6HTvrzYvtu4Tjh3LpgyaBUkKgMgL4AcxXnNiFwH6.mxl",
+   "title": "Yankee Doodle",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/25/QmaibySqhigs1MaSQUBqqEQiiJsq29e7MrEXnXsCTUWJuX.mxl",
+   "title": "Yankee Doodle",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/8/Qma9gCBYwvZi9PY6jxJSdUHQJno2c3jb19gp9HbsUA5mHW.mxl",
+   "title": "Yankee Doodle",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/17/53/QmZXx7oo8Cqp1dBtTC5cmKLZHdLMSqBmYXx3CdGwoRzyQN.mxl",
+   "title": "Yankee Doodle",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/26/QmTjQgHTzcUe3nJnSCSgYyYULoc8jJb1QMidHMXL8t1Sa2.mxl",
+   "title": "Yankee Doodle",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/26/QmTjPcnshBsu3UHt1cxeW3GxUts4mP9M4DhBpm1EivGPoq.mxl",
+   "title": "Yankee Doodle",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/6/25/QmNikZpXBQ7KoyUfFB4VZ3BQxD4Pc7NCNYpgaJ8tEpea9a.mxl",
+   "title": "Yankee Doodle",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/8/QmX9oTUkX2GZuYiYp67tZ8ryrycT8KZJgW5cKKH7DiXMxi.mxl",
+   "title": "Yankee Doodle - Anonymous (Traditional)",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 40,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

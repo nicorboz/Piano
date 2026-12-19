@@ -1,0 +1,166 @@
+{
+ "au-clair-de-la-lune": {
+  "ok": true,
+  "note": "mélodie de référence du cahier des charges"
+ },
+ "frere-jacques": {
+  "ok": true,
+  "note": "conforme ; chaque mesure jouée deux fois (version canon)"
+ },
+ "ah-vous-dirai-je": {
+  "ok": true,
+  "note": "conforme (A A B A B A)"
+ },
+ "claire-fontaine": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "mary-lamb": {
+  "ok": true,
+  "note": "conforme, joué deux fois"
+ },
+ "row-boat": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "yankee-doodle": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "oh-susanna": {
+  "ok": true,
+  "note": "conforme ; barres de mesure du refrain décalées de 2 temps dans la source (le son est juste)"
+ },
+ "saints": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "auld-lang-syne": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "my-bonnie": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "skip-lou": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "mountain": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "londonderry": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "santa-lucia": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "kalinka": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "korobeiniki": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "hanschen": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "drunken-sailor": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "jingle-bells": {
+  "ok": true,
+  "note": "conforme (en fa : une touche noire, si♭)"
+ },
+ "silent-night": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "tannenbaum": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "anges-campagnes": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "merry-christmas": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "deck-halls": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "joy-world": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "wenceslas": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "happy-birthday": {
+  "ok": true,
+  "note": "conforme, joué deux fois"
+ },
+ "ode-joie": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "minuet-g": {
+  "ok": true,
+  "note": "conforme (main droite)"
+ },
+ "new-world": {
+  "ok": true,
+  "note": "conforme (thème du largo)"
+ },
+ "mountain-king": {
+  "ok": true,
+  "note": "conforme (thème)"
+ },
+ "greensleeves": {
+  "ok": true,
+  "note": "conforme"
+ },
+ "london-bridge": {
+  "ok": false,
+  "note": "la partition retenue est une variation, pas la comptine"
+ },
+ "amazing-grace": {
+  "ok": false,
+  "note": "troisième ligne à la mauvaise octave"
+ },
+ "turkish-march": {
+  "ok": false,
+  "note": "mauvais morceau (marche turque traditionnelle, pas Mozart)"
+ },
+ "first-noel": {
+  "ok": false,
+  "note": "commence par 8 mesures vides"
+ },
+ "sakura": {
+  "ok": false,
+  "note": "mauvais morceau (thème de dessin animé)"
+ },
+ "toreador": {
+  "ok": false,
+  "note": "mauvais morceau (Poulenc, pas Bizet)"
+ },
+ "wedding-march": {
+  "ok": false,
+  "note": "mauvais morceau (marche traditionnelle, pas Mendelssohn)"
+ },
+ "shenandoah": {
+  "ok": false,
+  "note": "mauvais morceau (« Shenandoah Falls », air de violon)"
+ }
+}

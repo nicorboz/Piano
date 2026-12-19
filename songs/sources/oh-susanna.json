@@ -1,0 +1,64 @@
+{
+ "id": "oh-susanna",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/2/23/QmchjwvtpXykrxVrMHadPZLP7AHZ4ZgFjEg6qca7xpPFcm.mxl",
+  "title": "Stephen Foster - Oh Susanna",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/5/5058916.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/2/14/QmcCg1Zfn95kaH8M7tD2K7Vj2Vpr4jdcDsSHR7PryiesW5.mxl",
+   "title": "Oh! Susanna (Simple Lead Sheet)",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/55/QmWY8qwejrP1LFbKn5yFXZAyCX3abvncsjQJxLCcaeekTt.mxl",
+   "title": "Oh! Susanna",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/46/Qmcu2J3VSfvhx5rWMBNbnso9dd9oeTLaUgDqRE4E2xQRG1.mxl",
+   "title": "Oh Susanna Jazz",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/13/QmUc9EtQfopHYBQfnKYTzFkRHYYtvfhTxvtUoeV5YCouyP.mxl",
+   "title": "Oh Susanna",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/13/QmTcDBzRxZ4o896kfrrhUPuSvF2NukGY9d9hfR4dZV1aFr.mxl",
+   "title": "Oh Susanna",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/41/QmTR1JtZKumprmeoUFRcdJ8QHPW5pq4TrfbMPVGaf6xP9a.mxl",
+   "title": "Oh! Susanna - SATB",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/46/QmVu48uHB84EdHGyHcfSyVho8c2KAZK8aYJhMSTE3bjKSf.mxl",
+   "title": "Oh Susanna",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/6/QmV7UM7R2doVzWSNcQ4TN3LGxP9DJiur296KC9WkQLxZTH.mxl",
+   "title": "Oh Susanna!",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/55/QmXYSCeczB5qEHU9gASkA1iJcEiBcqDwF6udPmMv4TVmBJ.mxl",
+   "title": "Oh Susanna",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 13,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

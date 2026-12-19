@@ -1,0 +1,39 @@
+{
+ "id": "row-boat",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/7/43/QmPSePXLxB9tLjVPAkcgvT378osmtSKLDqPLR4iGrEQiWC.mxl",
+  "title": "Row row row your boat",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/1/4948599.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/14/23/QmWhyQKnEU8xgcB4Tpaa12xZ5AiFmL4xeyoCtwt876ciiX.mxl",
+   "title": "Row Row Row Your Boat",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/37/QmePdH7hz7b8EpVpFdEaKVQ2swX4bR5tyfT7EUcMdnNygU.mxl",
+   "title": "Row Row Row Your Boat",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/11/3/QmT4da3FghFCgWdQSSCn9jrtBphkKko5PRX3ef2jUvubBD.mxl",
+   "title": "Row row row your boat",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/50/QmVwjJ9DsorqnGiHnu8iiE2VdxWQAEMZozNV2WUkCg2DwN.mxl",
+   "title": "Row Row Row your boat",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 7,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

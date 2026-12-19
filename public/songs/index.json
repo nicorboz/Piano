@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "au-clair-de-la-lune",
+  "title": "Au clair de la lune",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 1,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 1 source(s) ; relu : mélodie de référence du cahier des charges"
+ },
+ {
+  "id": "frere-jacques",
+  "title": "Frère Jacques",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 16 source(s) ; relu : conforme ; chaque mesure jouée deux fois (version canon)"
+ },
+ {
+  "id": "ah-vous-dirai-je",
+  "title": "Ah ! vous dirai-je, maman",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 1,
+  "status": "source vérifiée",
+  "bars": 24,
+  "notes": "confirmé par 17 source(s) ; relu : conforme (A A B A B A)"
+ },
+ {
+  "id": "pont-avignon",
+  "title": "Sur le pont d'Avignon",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 2,
+  "status": "à écouter",
+  "bars": 12,
+  "notes": "source unique ; pas encore relu"
+ },
+ {
+  "id": "souris-verte",
+  "title": "Une souris verte",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "petit-navire",
+  "title": "Il était un petit navire",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "alouette",
+  "title": "Alouette",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "claire-fontaine",
+  "title": "À la claire fontaine",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 1,
+  "status": "source vérifiée",
+  "bars": 12,
+  "notes": "confirmé par 4 source(s) ; relu : conforme"
+ },
+ {
+  "id": "bon-tabac",
+  "title": "J'ai du bon tabac",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 73,
+  "notes": "source unique ; pas encore relu ; Étendue de 26 demi-tons (> 2 octaves) ; 18 notes différentes (version facile : 5 à 8 visées) ; 4 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "dagobert",
+  "title": "Le bon roi Dagobert",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 1,
+  "status": "à écouter",
+  "bars": 16,
+  "notes": "confirmé par 1 source(s) ; pas encore relu"
+ },
+ {
+  "id": "planter-choux",
+  "title": "Savez-vous planter les choux",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 2,
+  "status": "à écouter",
+  "bars": 4,
+  "notes": "confirmé par 1 source(s) ; pas encore relu ; 2 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "furet",
+  "title": "Il court, il court, le furet",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 2,
+  "status": "à écouter",
+  "bars": 23,
+  "notes": "source unique ; pas encore relu"
+ },
+ {
+  "id": "il-pleut-bergere",
+  "title": "Il pleut, il pleut, bergère",
+  "composer": "Louis-Victor Simon",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "cadet-rousselle",
+  "title": "Cadet Rousselle",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "malbrough",
+  "title": "Malbrough s'en va-t-en guerre",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 3,
+  "status": "à écouter",
+  "bars": 32,
+  "notes": "confirmé par 1 source(s) ; pas encore relu"
+ },
+ {
+  "id": "mere-michel",
+  "title": "La mère Michel",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 3,
+  "status": "à écouter",
+  "bars": 24,
+  "notes": "source unique ; pas encore relu"
+ },
+ {
+  "id": "ainsi-font",
+  "title": "Ainsi font, font, font",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "fais-dodo",
+  "title": "Fais dodo, Colas mon p'tit frère",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "capucine",
+  "title": "Dansons la capucine",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 1,
+  "status": "à écouter",
+  "bars": 8,
+  "notes": "source unique ; pas encore relu"
+ },
+ {
+  "id": "plus-au-bois",
+  "title": "Nous n'irons plus au bois",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 40,
+  "notes": "confirmé par 2 source(s) ; pas encore relu ; 12 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "promenons-nous",
+  "title": "Promenons-nous dans les bois",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "guilleri",
+  "title": "Compère Guilleri",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 3,
+  "status": "à écouter",
+  "bars": 17,
+  "notes": "source unique ; pas encore relu ; 9 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "marches-palais",
+  "title": "Aux marches du palais",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 2,
+  "status": "à écouter",
+  "bars": 16,
+  "notes": "source unique ; pas encore relu"
+ },
+ {
+  "id": "coquelicot",
+  "title": "Gentil coquelicot",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "lorraine",
+  "title": "En passant par la Lorraine",
+  "composer": "Traditionnel",
+  "world": 1,
+  "difficulty": 3,
+  "status": "à écouter",
+  "bars": 16,
+  "notes": "confirmé par 1 source(s) ; pas encore relu"
+ },
+ {
+  "id": "old-macdonald",
+  "title": "Dans la ferme de Mathurin",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 1,
+  "status": "à écouter",
+  "bars": 16,
+  "notes": "source unique ; pas encore relu"
+ },
+ {
+  "id": "mary-lamb",
+  "title": "Mary Had a Little Lamb",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 1,
+  "status": "source vérifiée",
+  "bars": 8,
+  "notes": "confirmé par 10 source(s) ; relu : conforme, joué deux fois"
+ },
+ {
+  "id": "london-bridge",
+  "title": "London Bridge",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 33,
+  "notes": "confirmé par 3 source(s) ; relu : la partition retenue est une variation, pas la comptine ; 11 notes différentes (version facile : 5 à 8 visées) ; 3 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "row-boat",
+  "title": "Row, Row, Row Your Boat",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 4 source(s) ; relu : conforme"
+ },
+ {
+  "id": "yankee-doodle",
+  "title": "Yankee Doodle",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 9,
+  "notes": "confirmé par 12 source(s) ; relu : conforme ; 9 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "oh-susanna",
+  "title": "Oh! Susanna",
+  "composer": "Stephen Foster",
+  "world": 2,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 25,
+  "notes": "confirmé par 9 source(s) ; relu : conforme ; barres de mesure du refrain décalées de 2 temps dans la source (le son est juste)"
+ },
+ {
+  "id": "amazing-grace",
+  "title": "Amazing Grace",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 2,
+  "status": "écarté",
+  "bars": 33,
+  "notes": "confirmé par 4 source(s) ; relu : troisième ligne à la mauvaise octave"
+ },
+ {
+  "id": "saints",
+  "title": "When the Saints Go Marching In",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 1,
+  "status": "source vérifiée",
+  "bars": 32,
+  "notes": "confirmé par 12 source(s) ; relu : conforme"
+ },
+ {
+  "id": "greensleeves",
+  "title": "Greensleeves",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "source vérifiée",
+  "bars": 34,
+  "notes": "confirmé par 13 source(s) ; relu : conforme ; 13 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "scarborough",
+  "title": "Scarborough Fair",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 38,
+  "notes": "confirmé par 7 source(s) ; pas encore relu ; 9 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "auld-lang-syne",
+  "title": "Ce n'est qu'un au revoir",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 17,
+  "notes": "confirmé par 15 source(s) ; relu : conforme"
+ },
+ {
+  "id": "my-bonnie",
+  "title": "My Bonnie",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 33,
+  "notes": "confirmé par 4 source(s) ; relu : conforme"
+ },
+ {
+  "id": "skip-lou",
+  "title": "Skip to My Lou",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 1 source(s) ; relu : conforme"
+ },
+ {
+  "id": "pop-weasel",
+  "title": "Pop Goes the Weasel",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 33,
+  "notes": "confirmé par 2 source(s) ; pas encore relu ; 9 notes différentes (version facile : 5 à 8 visées) ; 2 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "mountain",
+  "title": "She'll Be Coming 'Round the Mountain",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 6 source(s) ; relu : conforme ; 9 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "londonderry",
+  "title": "Londonderry Air",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 36 source(s) ; relu : conforme ; 12 notes différentes (version facile : 5 à 8 visées) ; 1 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "cucaracha",
+  "title": "La Cucaracha",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 85,
+  "notes": "source unique ; pas encore relu ; 11 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "santa-lucia",
+  "title": "Santa Lucia",
+  "composer": "Teodoro Cottrau",
+  "world": 2,
+  "difficulty": 4,
+  "status": "source vérifiée",
+  "bars": 37,
+  "notes": "confirmé par 20 source(s) ; relu : conforme ; 13 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "funiculi",
+  "title": "Funiculì, funiculà",
+  "composer": "Luigi Denza",
+  "world": 2,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 79,
+  "notes": "confirmé par 1 source(s) ; pas encore relu ; 11 notes différentes (version facile : 5 à 8 visées) ; 2 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "sakura",
+  "title": "Sakura, Sakura",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 57,
+  "notes": "source unique ; relu : mauvais morceau (thème de dessin animé) ; 21 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "kalinka",
+  "title": "Kalinka",
+  "composer": "Ivan Larionov",
+  "world": 2,
+  "difficulty": 4,
+  "status": "source vérifiée",
+  "bars": 35,
+  "notes": "confirmé par 3 source(s) ; relu : conforme ; 9 notes différentes (version facile : 5 à 8 visées) ; 1 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "korobeiniki",
+  "title": "Korobeïniki",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "source vérifiée",
+  "bars": 24,
+  "notes": "confirmé par 16 source(s) ; relu : conforme ; 10 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "hanschen",
+  "title": "Hänschen klein",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 1,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 1 source(s) ; relu : conforme"
+ },
+ {
+  "id": "drunken-sailor",
+  "title": "Drunken Sailor",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 8 source(s) ; relu : conforme ; 9 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "shenandoah",
+  "title": "Shenandoah",
+  "composer": "Traditionnel",
+  "world": 2,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 33,
+  "notes": "confirmé par 9 source(s) ; relu : mauvais morceau (« Shenandoah Falls », air de violon) ; 9 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "jingle-bells",
+  "title": "Vive le vent",
+  "composer": "James Lord Pierpont",
+  "world": 3,
+  "difficulty": 1,
+  "status": "source vérifiée",
+  "bars": 16,
+  "notes": "confirmé par 5 source(s) ; relu : conforme (en fa : une touche noire, si♭)"
+ },
+ {
+  "id": "silent-night",
+  "title": "Douce nuit",
+  "composer": "Franz Xaver Gruber",
+  "world": 3,
+  "difficulty": 4,
+  "status": "source vérifiée",
+  "bars": 12,
+  "notes": "confirmé par 18 source(s) ; relu : conforme ; 11 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "tannenbaum",
+  "title": "Mon beau sapin",
+  "composer": "Traditionnel",
+  "world": 3,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 17,
+  "notes": "confirmé par 8 source(s) ; relu : conforme"
+ },
+ {
+  "id": "il-est-ne",
+  "title": "Il est né, le divin enfant",
+  "composer": "Traditionnel",
+  "world": 3,
+  "difficulty": 3,
+  "status": "à écouter",
+  "bars": 65,
+  "notes": "confirmé par 3 source(s) ; pas encore relu"
+ },
+ {
+  "id": "anges-campagnes",
+  "title": "Les anges dans nos campagnes",
+  "composer": "Traditionnel",
+  "world": 3,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 42,
+  "notes": "confirmé par 11 source(s) ; relu : conforme"
+ },
+ {
+  "id": "merry-christmas",
+  "title": "We Wish You a Merry Christmas",
+  "composer": "Traditionnel",
+  "world": 3,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 17,
+  "notes": "confirmé par 15 source(s) ; relu : conforme"
+ },
+ {
+  "id": "deck-halls",
+  "title": "Deck the Halls",
+  "composer": "Traditionnel",
+  "world": 3,
+  "difficulty": 4,
+  "status": "source vérifiée",
+  "bars": 34,
+  "notes": "confirmé par 4 source(s) ; relu : conforme ; 10 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "joy-world",
+  "title": "Joy to the World",
+  "composer": "Georg Friedrich Haendel (attribué)",
+  "world": 3,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 20,
+  "notes": "confirmé par 18 source(s) ; relu : conforme"
+ },
+ {
+  "id": "adeste",
+  "title": "Adeste fideles",
+  "composer": "John Francis Wade",
+  "world": 3,
+  "difficulty": 3,
+  "status": "à écouter",
+  "bars": 41,
+  "notes": "confirmé par 22 source(s) ; pas encore relu"
+ },
+ {
+  "id": "boeuf-ane",
+  "title": "Entre le bœuf et l'âne gris",
+  "composer": "Traditionnel",
+  "world": 3,
+  "difficulty": 2,
+  "status": "à écouter",
+  "bars": 10,
+  "notes": "confirmé par 1 source(s) ; pas encore relu"
+ },
+ {
+  "id": "minuit-chretiens",
+  "title": "Minuit, chrétiens",
+  "composer": "Adolphe Adam",
+  "world": 3,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 60,
+  "notes": "confirmé par 9 source(s) ; pas encore relu ; 13 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "wenceslas",
+  "title": "Good King Wenceslas",
+  "composer": "Traditionnel",
+  "world": 3,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 17,
+  "notes": "confirmé par 7 source(s) ; relu : conforme"
+ },
+ {
+  "id": "first-noel",
+  "title": "The First Noel",
+  "composer": "Traditionnel",
+  "world": 3,
+  "difficulty": 3,
+  "status": "écarté",
+  "bars": 34,
+  "notes": "confirmé par 22 source(s) ; relu : commence par 8 mesures vides"
+ },
+ {
+  "id": "carol-bells",
+  "title": "Carol of the Bells",
+  "composer": "Mykola Leontovytch",
+  "world": 3,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 70,
+  "notes": "confirmé par 5 source(s) ; pas encore relu ; 11 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "happy-birthday",
+  "title": "Joyeux anniversaire",
+  "composer": "Mildred et Patty Hill",
+  "world": 3,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 9,
+  "notes": "confirmé par 12 source(s) ; relu : conforme, joué deux fois ; 1 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "ode-joie",
+  "title": "Ode à la joie",
+  "composer": "Ludwig van Beethoven",
+  "world": 4,
+  "difficulty": 2,
+  "status": "source vérifiée",
+  "bars": 24,
+  "notes": "confirmé par 19 source(s) ; relu : conforme"
+ },
+ {
+  "id": "fur-elise",
+  "title": "Lettre à Élise",
+  "composer": "Ludwig van Beethoven",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 126,
+  "notes": "confirmé par 1 source(s) ; pas encore relu ; Étendue de 31 demi-tons (> 2 octaves) ; 35 déplacements de main trop rapides pour une petite main ; 27 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "moonlight",
+  "title": "Sonate au clair de lune",
+  "composer": "Ludwig van Beethoven",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 63,
+  "notes": "source unique ; pas encore relu ; Étendue de 28 demi-tons (> 2 octaves) ; 34 déplacements de main trop rapides pour une petite main ; 23 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "fifth-symphony",
+  "title": "5e Symphonie",
+  "composer": "Ludwig van Beethoven",
+  "world": 4,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "minuet-g",
+  "title": "Menuet en sol",
+  "composer": "Christian Petzold",
+  "world": 4,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 32,
+  "notes": "confirmé par 13 source(s) ; relu : conforme (main droite) ; 9 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "canon",
+  "title": "Canon",
+  "composer": "Johann Pachelbel",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 57,
+  "notes": "confirmé par 7 source(s) ; pas encore relu ; Étendue de 31 demi-tons (> 2 octaves) ; 13 déplacements de main trop rapides pour une petite main ; 21 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "kleine-nachtmusik",
+  "title": "Petite musique de nuit",
+  "composer": "Wolfgang Amadeus Mozart",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 103,
+  "notes": "source unique ; pas encore relu ; Étendue de 26 demi-tons (> 2 octaves) ; 24 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "turkish-march",
+  "title": "Marche turque",
+  "composer": "Wolfgang Amadeus Mozart",
+  "world": 4,
+  "difficulty": 2,
+  "status": "écarté",
+  "bars": 32,
+  "notes": "confirmé par 3 source(s) ; relu : mauvais morceau (marche turque traditionnelle, pas Mozart)"
+ },
+ {
+  "id": "papageno",
+  "title": "Air de Papageno",
+  "composer": "Wolfgang Amadeus Mozart",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 129,
+  "notes": "source unique ; pas encore relu ; Étendue de 34 demi-tons (> 2 octaves) ; 20 notes différentes (version facile : 5 à 8 visées) ; 1 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "spring",
+  "title": "Le Printemps",
+  "composer": "Antonio Vivaldi",
+  "world": 4,
+  "difficulty": 3,
+  "status": "à écouter",
+  "bars": 27,
+  "notes": "confirmé par 1 source(s) ; pas encore relu ; 4 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "winter",
+  "title": "L'Hiver (largo)",
+  "composer": "Antonio Vivaldi",
+  "world": 4,
+  "difficulty": 0,
+  "status": "écarté",
+  "bars": 0,
+  "notes": "Aucune source libre exploitable trouvée"
+ },
+ {
+  "id": "jesu-joy",
+  "title": "Jésus que ma joie demeure",
+  "composer": "Johann Sebastian Bach",
+  "world": 4,
+  "difficulty": 3,
+  "status": "à écouter",
+  "bars": 73,
+  "notes": "confirmé par 3 source(s) ; pas encore relu"
+ },
+ {
+  "id": "prelude-c",
+  "title": "Prélude en do majeur",
+  "composer": "Johann Sebastian Bach",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 63,
+  "notes": "confirmé par 12 source(s) ; pas encore relu ; Étendue de 31 demi-tons (> 2 octaves) ; 45 déplacements de main trop rapides pour une petite main ; 27 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "brahms-lullaby",
+  "title": "Berceuse",
+  "composer": "Johannes Brahms",
+  "world": 4,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 37,
+  "notes": "confirmé par 6 source(s) ; pas encore relu ; 4 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "hungarian-5",
+  "title": "Danse hongroise n° 5",
+  "composer": "Johannes Brahms",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 142,
+  "notes": "source unique ; pas encore relu ; Étendue de 36 demi-tons (> 2 octaves) ; 27 notes différentes (version facile : 5 à 8 visées) ; 1 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "trout",
+  "title": "La Truite",
+  "composer": "Franz Schubert",
+  "world": 4,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 182,
+  "notes": "source unique ; pas encore relu"
+ },
+ {
+  "id": "ave-maria-schubert",
+  "title": "Ave Maria",
+  "composer": "Franz Schubert",
+  "world": 4,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 26,
+  "notes": "source unique ; pas encore relu ; 11 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "wedding-march",
+  "title": "Marche nuptiale",
+  "composer": "Felix Mendelssohn",
+  "world": 4,
+  "difficulty": 3,
+  "status": "écarté",
+  "bars": 27,
+  "notes": "confirmé par 4 source(s) ; relu : mauvais morceau (marche traditionnelle, pas Mendelssohn) ; 9 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "traumerei",
+  "title": "Rêverie",
+  "composer": "Robert Schumann",
+  "world": 4,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 44,
+  "notes": "source unique ; pas encore relu ; 21 notes différentes (version facile : 5 à 8 visées) ; 2 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "happy-farmer",
+  "title": "Le Gai Laboureur",
+  "composer": "Robert Schumann",
+  "world": 4,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 25,
+  "notes": "confirmé par 4 source(s) ; pas encore relu ; 10 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "nocturne-9-2",
+  "title": "Nocturne op. 9 n° 2",
+  "composer": "Frédéric Chopin",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 36,
+  "notes": "confirmé par 3 source(s) ; pas encore relu ; Étendue de 32 demi-tons (> 2 octaves) ; 10 déplacements de main trop rapides pour une petite main ; 29 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "blue-danube",
+  "title": "Le Beau Danube bleu",
+  "composer": "Johann Strauss II",
+  "world": 4,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 67,
+  "notes": "confirmé par 1 source(s) ; pas encore relu ; Étendue de 29 demi-tons (> 2 octaves) ; 18 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "radetzky",
+  "title": "Marche de Radetzky",
+  "composer": "Johann Strauss I",
+  "world": 4,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 69,
+  "notes": "source unique ; pas encore relu ; 15 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "new-world",
+  "title": "Symphonie du Nouveau Monde (largo)",
+  "composer": "Antonín Dvořák",
+  "world": 4,
+  "difficulty": 3,
+  "status": "source vérifiée",
+  "bars": 15,
+  "notes": "confirmé par 1 source(s) ; relu : conforme (thème du largo)"
+ },
+ {
+  "id": "hallelujah",
+  "title": "Alléluia",
+  "composer": "Georg Friedrich Haendel",
+  "world": 4,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 91,
+  "notes": "confirmé par 3 source(s) ; pas encore relu ; 12 notes différentes (version facile : 5 à 8 visées) ; 3 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "flowers-waltz",
+  "title": "Valse des fleurs",
+  "composer": "Piotr Ilitch Tchaïkovski",
+  "world": 5,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 53,
+  "notes": "source unique ; pas encore relu ; Étendue de 31 demi-tons (> 2 octaves) ; 18 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "sugar-plum",
+  "title": "Danse de la fée Dragée",
+  "composer": "Piotr Ilitch Tchaïkovski",
+  "world": 5,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 83,
+  "notes": "confirmé par 1 source(s) ; pas encore relu ; 19 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "swan-lake",
+  "title": "Le Lac des cygnes",
+  "composer": "Piotr Ilitch Tchaïkovski",
+  "world": 5,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 27,
+  "notes": "confirmé par 3 source(s) ; pas encore relu ; 12 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "sleeping-beauty",
+  "title": "La Belle au bois dormant (valse)",
+  "composer": "Piotr Ilitch Tchaïkovski",
+  "world": 5,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 300,
+  "notes": "source unique ; pas encore relu ; Étendue de 29 demi-tons (> 2 octaves) ; 11 déplacements de main trop rapides pour une petite main ; 22 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "mountain-king",
+  "title": "Dans l'antre du roi de la montagne",
+  "composer": "Edvard Grieg",
+  "world": 5,
+  "difficulty": 4,
+  "status": "source vérifiée",
+  "bars": 24,
+  "notes": "confirmé par 4 source(s) ; relu : conforme (thème) ; 14 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "morning-mood",
+  "title": "Au matin",
+  "composer": "Edvard Grieg",
+  "world": 5,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 87,
+  "notes": "source unique ; pas encore relu ; Étendue de 34 demi-tons (> 2 octaves) ; 5 déplacements de main trop rapides pour une petite main ; 33 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "habanera",
+  "title": "Habanera",
+  "composer": "Georges Bizet",
+  "world": 5,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 48,
+  "notes": "source unique ; pas encore relu ; Étendue de 28 demi-tons (> 2 octaves) ; 11 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "toreador",
+  "title": "Toréador",
+  "composer": "Georges Bizet",
+  "world": 5,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 329,
+  "notes": "source unique ; relu : mauvais morceau (Poulenc, pas Bizet) ; 18 notes différentes (version facile : 5 à 8 visées) ; 3 déplacement(s) de main rapide(s)"
+ },
+ {
+  "id": "cancan",
+  "title": "Cancan",
+  "composer": "Jacques Offenbach",
+  "world": 5,
+  "difficulty": 4,
+  "status": "écarté",
+  "bars": 172,
+  "notes": "source unique ; pas encore relu ; Étendue de 36 demi-tons (> 2 octaves) ; 11 déplacements de main trop rapides pour une petite main ; 24 notes différentes (version facile : 5 à 8 visées)"
+ },
+ {
+  "id": "william-tell",
+  "title": "Guillaume Tell (galop)",
+  "composer": "Gioachino Rossini",
+  "world": 5,
+  "difficulty": 4,
+  "status": "à écouter",
+  "bars": 49,
+  "notes": "confirmé par 2 source(s) ; pas encore relu ; 10 notes différentes (version facile : 5 à 8 visées)"
+ }
+]

@@ -1,0 +1,109 @@
+{
+ "id": "joy-world",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/0/7/Qma8H26kZnT22ztW3kWB1GF7CRafdE8tYps8kjb1mYGpZQ.mxl",
+  "title": "Joy to the World",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/6/5904996.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/4/57/QmeZrA8jEyADeZwSZroxGP6LLGVrGaw2oQpPnxeJbJb7od.mxl",
+   "title": "Joy to the World (SATB)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/43/QmWS5kSDpsn28gVwzcjtGVRf6LBjLh9tQGxAhZP8CQ8CEe.mxl",
+   "title": "Freue dich Welt",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/44/QmWtfzdfL23CWXYm3m8BaZ2ANASzhwTL4CiZVzsexpxAvn.mxl",
+   "title": "Joy to the World",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/28/QmWkH9RDAdE3LK1i179v7wptKdSg27SSKMBwZCT1jvW7Zu.mxl",
+   "title": "Joy to the world-Haendel-Watts orig",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/41/QmWRM5JfHRRdXvbMTCyybYdEqoMxQheqSoVM2icXmMW64K.mxl",
+   "title": "Joy To The World",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/49/QmWV7Zi7MmPd4nhX3TJLLztb5uizL1GGqcojG3vB61zMX4.mxl",
+   "title": "Lowell Mason Handel - Joy to the World",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/30/QmPLXeRCZQ2qiVC1yYtiZbCkaPSgFStCpsjFpDnvDqW8Cz.mxl",
+   "title": "Joy to the World masterscore",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/31/QmPmh4crohsLcUDEU8vBQvrHC31Kfgw4XuFmmHHP1kgKPo.mxl",
+   "title": "Lowell Mason Handel - Joy to the World",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/17/QmPeVH15vebBAorgctGFVWBcFPZ1AcF7vGNJcNMyW8gTEV.mxl",
+   "title": "Joy to the World! The Lord is Come",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/56/QmPziLMRRaDdo8mS6wKyBruxjc8KKVJCWxC2wirN7MVzfF.mxl",
+   "title": "Joy To the World",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/17/QmdeRHJfGbqXDR9erYonNPRewmgbWyfd4o8F2VLKpwHCkk.mxl",
+   "title": "Joy to the World",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/16/12/QmYBBVB5X1ZnYzoVq1J1Fvi88zqHtGSoUPxvfr7ChDo78S.mxl",
+   "title": "Joy to the World (1)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/3/QmS475wBC1GERtKr2EnDe9uTUffwJjgAXCLvaqZtewQLTo.mxl",
+   "title": "Joy to the World",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/9/27/QmRJ5wJBRDhgrARtSboD5sjbNvJRXmLrFHnwsxQWMXGyDi.mxl",
+   "title": "89 Joy to the World - Chord",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/4/42/QmeswDWJUUYoFFusuur9zVCPYwQhyp4PJSNZpco7FDWWo4.mxl",
+   "title": "Lowell Mason Handel - Joy to the World",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/15/Qmad7R8dxDNugUQvfjXRq98fJb3jDQxHKMQZZRD64qT2wQ.mxl",
+   "title": "Joy to the World - Lowell Mason",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/17/51/QmZWh8ttxpYTGVqgNW77cvjjRN5FrFnEXcFB2kXr6LkiJK.mxl",
+   "title": "Joy to the world v2--DP-SATB",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/1/QmZ2MQciHe9etbL39SphG8dtPyw6kgzt51zSt8VwDaNqx6.mxl",
+   "title": "775 Joy To The World Multi",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 39,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

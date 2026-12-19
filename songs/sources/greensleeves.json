@@ -1,0 +1,86 @@
+{
+ "id": "greensleeves",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/2/51/QmcWthnKDso6TEsXuVz9T9gRj2zymiwugxSKYpHiDPo4da.mxl",
+  "title": "Greensleeves",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/3/5436903.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/13/8/QmV95NB9r4Sq39UEvsRbCU3wJwSimZKeai14H32H7mRnmK.mxl",
+   "title": "Greensleeves Duet",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/8/34/QmQNqsspDfCChXVoAFUo13GUEcSrZcVQVt1JcW4x1B16Qe.mxl",
+   "title": "Greensleeves Piano Debutant with fingering",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/34/QmdNPGyM9Q7jPVVBy7gg5z5VLAZ2Lz3Q4SZWaa5SC52a44.mxl",
+   "title": "Greensleeves",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/0/5/Qma63YW7UjSpVL9AVbGTmNNfasMfS89uFkvcxiPrvb9qRe.mxl",
+   "title": "Greensleeves for Student Orchestra",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/3/Qmb45q9rxryNyvkqhX8YPnxTsTxN5Z2ZAyT57HsYGhdKCo.mxl",
+   "title": "Demonstration: Greensleeves (Diatonic Harmonization)",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/5/32/QmfMLyHqSwd3x6LDdmoW4PRcQ4q8W5FjCGJNKencJfYctf.mxl",
+   "title": "Greensleeves",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/15/51/QmXWWkTSfAgQFZyzWeJPwGMBFsJR14DkAjZYCo8SSCC2gw.mxl",
+   "title": "Greensleeves",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/1/6/Qmb74jSTKSc27EbrhxGKwVEdQZ1ErQanT39FoJXy8GJh8G.mxl",
+   "title": "What Child Is This - SATB Greensleeves",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/1/55/QmbYMY6Sj6tdFJz5F6EHS2XJuSL4kafFMWid9JZURCjF2n.mxl",
+   "title": "Greensleeves",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/2/9/QmcaTe7NXa9seC4jrpHF5qgALZ5TsfRYdUfB3MeCmtFihA.mxl",
+   "title": "Greensleeves",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/34/QmWN8arZmKG8tkHdcCf5rXrEHPU86urapcHoqoarJTMjQ9.mxl",
+   "title": "What Child Is This?",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/9/QmPaUjQgXuLzkcpN6fePg6UjhsMQ9CsJRT1BG3F3h3evFF.mxl",
+   "title": "Traditional music - Greensleeves",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/39/QmPQPr5a3VUnMDUVPwi9NQRXvxUeHSTMGPok57kw3dsXRe.mxl",
+   "title": "Greensleeves",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 39,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "13 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

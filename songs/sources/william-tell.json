@@ -1,0 +1,31 @@
+{
+ "id": "william-tell",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/1/54/QmbymaL9jkGrLqdvvmWTGbk5ch8AUtMKgdLKarsTR4ipLp.mxl",
+  "title": "William Tell",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/4/4938118.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/3/51/QmdWdQHyREABu3hLjxDfvLBhUsmW8Dr2yfW2poJNMUUxa9.mxl",
+   "title": "William Tell. JaW.248",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/32/QmeMazvyFTpTFQBtYq5Wi6AYWpp6EiPxGSeet7q8RHRGkF.mxl",
+   "title": "William Tell",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 9,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "10 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

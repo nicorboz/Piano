@@ -1,0 +1,94 @@
+{
+ "id": "merry-christmas",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/3/12/QmdBfncVj9siBE18aDPx3wgPR4N78EeVrpWLcSAfripYBu.mxl",
+  "title": "Traditional music - We Wish You a Merry Christmas",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/9/4812363.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/17/6/QmZ731fqYGeM85fHPQDbKmeS31yyAjKKSPk5hK2WRNALwh.mxl",
+   "title": "We Wish You a Merry Christmas",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/9/QmRavoTqkSJjECqApGy8Ptv67qmgnV3xkz2hTU7hpyidhS.mxl",
+   "title": "We wish you a merry Christmas",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/47/QmWUwL8QuJxW7RTTYH9jmjZdgNkwk5LavY637GFPM9xPj1.mxl",
+   "title": "We Wish You A Merry Christmas",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/4/QmS5UUitFsBtqDNGRkQTDcnUJhLp8dchG3nVqXfHM5PCzd.mxl",
+   "title": "We wish you a merry chrismas",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/10/40/QmSrBiF9B7kFNtAV1EHH8Jdm6sFm3ccatcp8uPgQuAdb9s.mxl",
+   "title": "We Wish You a Merry Christmas",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/43/QmUSQmzzhN8ACgigTaVv1mXVYb9HxHJwZojQMvo1hxoDLt.mxl",
+   "title": "Traditional music - We Wish You A Merry Christmas",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/43/QmRSYgs3jvLQMTdwaDaGV4EAJKyndRhoxFQppHXwfjKWCE.mxl",
+   "title": "We wish you a merry Christmas",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/0/QmR1Dec5j2EX6gysSvW7iemBW39asrjdhZ1STCC7kdbGrr.mxl",
+   "title": "Traditional music - We Wish You a Merry Christmas [Gw]",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/5/Qme6nqPQiHu7BqssTZVzzuXNsLLmSj1xiMRxmet2tksQ3P.mxl",
+   "title": "Traditional music - We Wish You A Merry Christmas",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/18/QmQEYd4UHpcw8z8fVySk2trzRhHA2hUsxEEaBjqnYe84rX.mxl",
+   "title": "We wish you a merry christmas",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/8/45/QmQTinmhPfxoYKMcq4XjmMTzS4WJL8To4B31fDeGQ9YgbA.mxl",
+   "title": "Traditional music - We Wish You a Merry Christmas [Gw]",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/7/QmQ81q6Z4Twn2evvrjPE9Rv2zwHeJe9qBBqUA9t1fZ9UrY.mxl",
+   "title": "Traditional music - We Wish You a Merry Christmas",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/10/QmTA6yY6dHMa7TciKnWwZTomWb6s7Z4HLkJotcCgVbTePn.mxl",
+   "title": "We Wish You A Merry Christmas",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/11/19/QmTf4qsq4rgN1eSQQFUwSn5gUwiNmuXfh5h8jTpSDcgwTA.mxl",
+   "title": "We Wish you a Merry Christmas.",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/15/52/QmXxUd5pKeLecnqaq5XNs84E6sik1W8VprSPfgPFzfoei5.mxl",
+   "title": "We Wish You a Merry Christmas",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 34,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

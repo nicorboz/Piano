@@ -1,0 +1,66 @@
+{
+ "id": "shenandoah",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/17/21/QmZg755S97WUsBZ2qfua1MbbfK6jvtmaEUrjaBhYBQg9Df.mxl",
+  "title": "Shenandoah Falls",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/2/4585116.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/1/45/QmbToUXQjRDX24psyvfGxPHtM8JYkH4zpXwnudAf7sULig.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/39/QmPQCrfhmASdU7YoJVuibrZs5zBJYKX5cBq4LRhUGp2fSv.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/11/QmSbxob7qYFXmbsRRpL7ohSZm2sekbEuNcS35YgUGP5XKo.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/44/QmUtHpmSRmTW4seCeiV7rnQw2wkQQviUcJtDkrcmK7XosN.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/10/QmeA4AYZM4okTU1CdC8XRBrb1AUrimsAQjEeW2VFzNhKAX.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/32/QmQMcKXDvqETQXFTVvUKoLqQeZNDm5oSCuxuk8AkrzhUUM.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/55/QmQYhMdZTPGUdCbxWswNRDcaxkZQtYbL9798u36UScSy3y.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/26/QmTjBoP3DpU59KfyQuPorvgbVBTYMSmvCutwAkKanT17zT.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/13/QmXcPdMTmH1KpxepGSTdbG1zVkcQxoL2YbnCadZRk11JxE.mxl",
+   "title": "Shenandoah Falls",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 33,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

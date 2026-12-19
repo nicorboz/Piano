@@ -1,0 +1,121 @@
+{
+ "id": "santa-lucia",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/16/11/QmYbgAhtD2TziYjDUjdYYW5z1GHSLv24nhTXtYJ2pExD5c.mxl",
+  "title": "Santa Lucia",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/0/4598962.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/10/11/QmSbQzTMfhErecFE5T4LD8hNupS1ZzhtXLgkFGGHAzetgy.mxl",
+   "title": "Santa Lucia",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/20/QmbFkr5ssnFrarAYWpbuKqGnnYvRECgbvT3WvepEbGHrdk.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/2/31/QmcmqZYNHDceYFEorDsg1U9FrfGH7MDScAWDABiZhi3tij.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/6/QmP7TetjYzSbkkDx2xGiR1JDKTTmhRRHJyp3F5ZtPtDeif.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/8/Qmd9Gn8c3ChnxRNtKSptXN6vZZwxcr4oMowBHQNS3r35ET.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/14/QmdC73NXLZahmquymXUdRW76XLxVKEB1WCGiPaCoSdtmnm.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/6/QmS7VTNAim7yJXd4fHhjXTPVw84ZTSSbt3qDK8tj3zf42q.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/25/QmUizLHVbnj2hLGqKUGChKTzxrNTkuzxnV3ygrsGVEv3ad.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/27/QmUJdZY5Wz3KKwUGyFA4a2p7urYGAbS5Fzdevr39P9QCPb.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/41/QmRRUYLP4rWDjWLPtUcJwBnJ3JEHPEoDAC9hUCDDthMV8m.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/16/QmeDyQjiTyhc45nqmyfnsEKLeDziwjQbCNgw5RfEuozLqo.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/41/QmaRztgtzggNhZCXsrKHmU54TjMyzmpmNuN2GvX5ZkSC5v.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/13/QmQcjvPJnxwqAczU2vYgXRZaVXzun2nxF5nroGxtuEs9CS.mxl",
+   "title": "Santa Lucia in A Major",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/13/QmQcQ8UsYMFhhhSpe8X3qJq2jkNTRfWGnapGyWe9BWFTRN.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/55/QmTY9oombFvRPUTE8Ft6pJ5vGjVygZs6Y1i1feLueyvpkZ.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/23/QmVhxALZUn8aXzWNFcqyNAd11zD6XRwG9PseKWfRv1RJTP.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/43/QmVSvmfwsDBzJ62QFx61rJvmrg5f5z1yhyT5AefCjytwQP.mxl",
+   "title": "Sul mare luccica (Santa Lucia) - Anonymous (Traditional)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/42/QmVsNaAW7joXfmyYtY1qPaNr8oKhjkL5gciTdqJG8MiSRW.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/57/QmVZ6yqLxbiiQavvMhrkarnumjaDexBZcyQkrf5afUuNnZ.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/6/40/QmNr9d8D8Vd3W9ihCRuxfFtXaJfy9uhuQrfnNwkfahFodG.mxl",
+   "title": "Santa Lucia",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 24,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "13 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

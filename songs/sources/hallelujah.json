@@ -1,0 +1,37 @@
+{
+ "id": "hallelujah",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/16/9/QmYaLTqui9onpNCQFmi9UgmzKQ1WJBzpJfqDq3oFFBZFf3.mxl",
+  "title": "Hallelujah Chorus Messiah Guitar Quartet in G",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/7/1313221.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/1/0/Qmb1piPDnhkD71u8Adswa9hesrjbuUYJG7v6jCrchhtQgS.mxl",
+   "title": "Hallelujah Chorus for Flute Quartet",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/8/QmR934gV47SXzwV2T4Nv2BhAnNGPs3yGqMM3z4YyW684nU.mxl",
+   "title": "Hallelujah Chorus",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/21/QmZgmvsoid6dLxmEcXYKeuUKZpMSsRsTyuupoyFYFZ11oC.mxl",
+   "title": "Hallelujah Chorus",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 9,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "12 notes différentes (version facile : 5 à 8 visées)",
+   "3 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

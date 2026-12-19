@@ -1,0 +1,86 @@
+{
+ "id": "minuet-g",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/16/54/QmYyG5prCb7Ezsk7XmYF9SSPD3M4873kWKyu1K8j8FgnLi.mxl",
+  "title": "Minuet in G",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/1/447366.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/4/57/QmeZGCq4yEPgFQahrVwV5AsP1bvLtv8zwaxRhD7tBwPRJH.mxl",
+   "title": "Menuet in G",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/10/28/QmSkKQMSEfTSmGsKKnEPUnudrFj5fbqyqGVckkjbGxzh3q.mxl",
+   "title": "Minuet in G major (BWV Anh.114)",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/32/QmVMiut78czREPdXcexEvFdPMunXaZWpMopTEYWGnh9SC7.mxl",
+   "title": "Minuet in G Major BWV Anh. 114",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/1/QmU2f2UabUtd63SFi6RsTi7PBYcP3kUtzMWCkEKfzkeqoH.mxl",
+   "title": "Minuet in G",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/12/QmbBxHjt3WGqNaPWnMZYh2h8Jk2dK8tctiaRTNFyQJTd25.mxl",
+   "title": "Minuet in G Major BMV 114 J.S.Bach",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/9/12/QmRB57nFXEY4k6RvNNgyDb8WT1mgks9AXQJE9u1TVoY4FH.mxl",
+   "title": "Minuet in G Major",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/56/Qmcz5k6U88FKoakAx6PmmkjcZG89eYfZkmLaR5Jhyvaxdx.mxl",
+   "title": "Minuet in G",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/24/QmPHf2JSTdnKNosdwGu2hJqisutHgj26kCF3gxmEJF7w86.mxl",
+   "title": "A Minuet in G Major",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/38/QmUq8P8pvoDes682mBCKFiSSdvmfdAXak31oEPnxVNBAqv.mxl",
+   "title": "Minuet in G Major",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/24/QmUHhtoSUryaVoqmuX8RXN2ZeCcnxH1rJktw7CuVjJLmQG.mxl",
+   "title": "Minuet in G",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/8/41/QmQRo9MPJgZPjKJvY6xZZo2LLv39i2yWfJ3k2icXTKfnf3.mxl",
+   "title": "Menuet in G - Guitar",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/11/37/QmTPVuFsV33qdg3jNhnNvVnEF1qMbmUcx6s7gGtUuqPKYk.mxl",
+   "title": "Minueto en G Anh.144",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/29/QmVKmwopCZ2WGfgDUemHYFmy5or3JUVr75vuT2U7kNbREh.mxl",
+   "title": "Bach Minuet in G",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 38,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

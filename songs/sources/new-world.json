@@ -1,0 +1,24 @@
+{
+ "id": "new-world",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/12/22/QmUGtwRrgLD5YJj5qd63skZPu9ptcgWQ5aKNiobPw5X3gx.mxl",
+  "title": "Largo from the New World Symphony",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/1/4960666.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/0/19/QmafghaK3xrRLsWe8gsuAiAKWutJr9bGtTZTVqSgGwWADw.mxl",
+   "title": "Largo from the New World Symphony",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 8,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

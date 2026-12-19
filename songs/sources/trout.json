@@ -1,0 +1,18 @@
+{
+ "id": "trout",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/7/37/QmPP4jZijL36C5vqVQykzA9kK5NMJ7Kc5DGzdNVPt3su21.mxl",
+  "title": "Die Forelle",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/2/5889623.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 3,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

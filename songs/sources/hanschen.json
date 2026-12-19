@@ -1,0 +1,24 @@
+{
+ "id": "hanschen",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/8/9/QmQat7zCtKGMMANcq87cb6ogpmenfZpghtaXNjLnCdq73s.mxl",
+  "title": "Hänschen Klein",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/7/3911446.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/1/7/Qmb8o8YRF28GCSHKR2wpgtt6UeuhViRPYRwA55yqgV2AHs.mxl",
+   "title": "Hänschen klein ging allein",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 3,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

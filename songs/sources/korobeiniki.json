@@ -1,0 +1,101 @@
+{
+ "id": "korobeiniki",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/1/45/QmbTXjfjDmZ7vdQopiPWxXVtxGY95xRS1XRTqDsBn3Sh6P.mxl",
+  "title": "Korobushka",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/3/4605994.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/1/52/QmbxZHoN4AYPBeVkKLpnfN9hZV4WaU7V5kCirhyLJUe2sT.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/2/10/QmcA2ZgQrV4RhogwuQDdzBVGypPJ7kzwgiGySGZHuzqmgp.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/55/QmdYXeqkrXNjEogggHrhMvYg8MJXtJekpRHjvnPucnJYLT.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/16/57/QmYZeoxiE3ca6h4mpMG6pSHxBg153Svk37wWjUsBNYFYWp.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/25/QmUi9pAQAecQ5tgwR8pLUZDU4itFbQ7ZjcoX2WfPHZfDSy.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/47/QmUUNHdBrvfo8PRNmXkA4tAUTSkwgNWkxu6d4xNBWp6CaU.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/46/QmRuRhfTxK1dxwZff5WKxycVRDLNk5w6js3xe5x2PSMmsx.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/50/QmRwk7nxZn26JBrZXjTaHc3YnA5LnehkZJNGNFdRNkBY6f.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/50/QmRwycaER9QpXvrndJFWwsULkG8piJTpPyHGCB8z1788yT.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/50/QmRwCqn2fwB32MFsAQHG7UguCiSgyeATCbfUfUCc3oo2rY.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/19/QmefFyWpuxh99BgMKPTzWek9A3zUthCMS3coZixt5h28hY.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/34/QmaNSFGySSWyqaqyWV6qAZ5qrVx8oxo4XnDAoCD1gLtKh1.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/41/QmQRws7TNfpUo6gNbVP9YVSup9nar3xMxcio2kZRps2trt.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/11/41/QmTRr7dB2AM4XtqfoprvVXewG4ufh63SZY7guaiadEe8sv.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/5/6/Qmf7sTboRvPD3WEacesHUxkZ5DpznBMVe5XkX9JzUcErGU.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/5/55/QmfYoDqaFSvpCgUEdpfs9A8bN8X7g9QJASgpCPZThcoMiW.mxl",
+   "title": "Korobushka",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 27,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "10 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

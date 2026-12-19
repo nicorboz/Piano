@@ -1,0 +1,39 @@
+{
+ "id": "claire-fontaine",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/7/16/QmPD8KJxtDLSJ8TXNt9NWEkfVBmKDFWbRDr7RjECeWzz8V.mxl",
+  "title": "A la Claire Fontaine - Piano",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/3/5057874.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/14/2/QmW3JjXEinTnntqjpw2afqNNzEP6V1YnSexU6VPJrSta7V.mxl",
+   "title": "A la claire fontaine",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/12/QmWBA7EcZa8DwcnpLpb3UQcfGYxr6emZZ828bVgG6BEHUW.mxl",
+   "title": "Traditional music - \\A la claire fontaine",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/36/QmSpZuPwjY8xZveGtJ31xX2XQyB16SHANn7XFhGo6sjuRq.mxl",
+   "title": "A la claire fontaine",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/43/QmeSNrKsT79HyBJy6L63tSg4UHFsC6dRWTBo952u6tJt5Q.mxl",
+   "title": "Traditional music - \\A la claire fontaine",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 6,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

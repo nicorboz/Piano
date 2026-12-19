@@ -1,0 +1,18 @@
+{
+ "id": "mere-michel",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/7/38/QmPq6CiY7pd5Db3WeZzHYE9FxS89peQn7KioCWrbF8eD78.mxl",
+  "title": "Traditional music - La mère Michel",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/3/4805599.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 1,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

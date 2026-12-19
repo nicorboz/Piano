@@ -1,0 +1,54 @@
+{
+ "id": "wenceslas",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/14/6/QmW7S5HcjdKM83757QM8JAK1fKrxeagyx676ip278nmP9z.mxl",
+  "title": "Good King Whatsisface",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/2/5866428.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/8/35/QmQoGL5ViykHY5ETsFmCuvpZhMwVrzGcE14LpdnavJDz3x.mxl",
+   "title": "Good King Wenceslas - Recorder Quartet",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/16/16/QmYDiA4NNYPQEAiDbqCMmPxFxLKgd7yLvXPuZTdjDfADoZ.mxl",
+   "title": "Good King Wenceslas - Tempus adest floridum (Spring has unwrapped her flowers) a 13th Century spring carol; adaptation by Rev. Thomas Helmore from Piae Cantiones 1582.",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/8/55/QmQYwinFAWVepBRSnLxrtRxn8hGYCpjw7yeDzeArZDrkvB.mxl",
+   "title": "Good King Wenceslas",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/17/2/QmZ3BBK5UY1RpFsShYCSRXRfM5WCWh6zkcbAM6HSSgM5HX.mxl",
+   "title": "Good King Wenceslas",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/11/47/QmTUPRAtLauYaA5CQxxnyExmNK654jRb83WsQubGLQBaLU.mxl",
+   "title": "King Wenceslas",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/14/QmVCx24jj3wNcNbjPDXLHiPRmW7Geuo91UZyskYZAJKp8D.mxl",
+   "title": "Good King Wenceslas",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/55/QmXYuwpJsJ4e4ETbo9dShDySCnUeVaoiAeqja1ow3jaNjN.mxl",
+   "title": "Traditional music - Good King Wenceslas",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 12,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

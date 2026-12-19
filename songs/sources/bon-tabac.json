@@ -1,0 +1,23 @@
+{
+ "id": "bon-tabac",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/16/11/QmYbNh279KdQTzUpAD4NhG8JkU4Y4CpwoeWaFko9BsGSGo.mxl",
+  "title": "Francisco Tárrega - Estudio sobre J'ai du bon tabac",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/3/5628633.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 3,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 26 demi-tons (> 2 octaves)"
+  ],
+  "warnings": [
+   "18 notes différentes (version facile : 5 à 8 visées)",
+   "4 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "nocturne-9-2",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/4/54/Qmeyjtu4qdeVj8ZwSCUV847bswqwqxSFVtoDWo1xDuUGwv.mxl",
+  "title": "Chopin - Nocturne Op. 9 No. 2 - Organ",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/3/5870814.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/3/30/QmdLc2evqhNAmuyUBAVJMLDiaCgJ3SoyXv6yvkd1wC7JPd.mxl",
+   "title": "Chopin - Nocturne Op. 9 No. 2",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/4/18/QmeE94j6WFzcwouwfE2LTAgfVMfeS4XM7ZyLtezSmrSLUt.mxl",
+   "title": "Chopin - Nocturne Op 9 No 2 E Flat Major",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/15/42/QmXswqaKg3zooREQM5Tb9J64SegsnmPJUU1p5HwG1ACmMR.mxl",
+   "title": "Nocturne Op.9 No.2",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 7,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 32 demi-tons (> 2 octaves)",
+   "10 déplacements de main trop rapides pour une petite main"
+  ],
+  "warnings": [
+   "29 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

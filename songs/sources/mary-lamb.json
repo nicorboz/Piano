@@ -1,0 +1,69 @@
+{
+ "id": "mary-lamb",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/5/22/QmfGfvtLX77QKc4sckfs8KMw3MG3vxsM9RNbB6kiCwQuSk.mxl",
+  "title": "Demonstration: Mary Had A Little Lamb (Borrowed Chords)",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/1/6371731.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/2/26/QmcjcsuXAURmd8MWBXUVNuD2exhc37jgUGN4a2Wao5ReP1.mxl",
+   "title": "Mary Had a Little Lamb",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/51/QmWW4yXumhAixXmZMJVtnRGmzqzuKHbemvPvZv2WwQW1PV.mxl",
+   "title": "Mary Had a Little Lamb",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/18/QmWE8BKJVMQfPwScymYyr31W247bdRTB34Msd6gYRSFbmd.mxl",
+   "title": "Mary Had a Little Lamb",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/29/QmPKArhNZTeXF1gAdoHxmmBydpdQP2w8dtoKSs6qYF69Dx.mxl",
+   "title": "Mary had a little lamb",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/46/Qmduj4rwk9Ftb4648ZXgTJM6emaj7E3V3MUKat9Jhr5fPx.mxl",
+   "title": "Mary Had A Little Lamb",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/5/QmZ6YxiEoAKbf67R5JbsvBz2dgEMahNTSTRtCpnCNzKXeD.mxl",
+   "title": "Mary had a little lamb",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/17/57/QmZZNpvuPAR7qiRenZL8Hi3MdpZUpfo9CdVqyF9Lj7rMv6.mxl",
+   "title": "Mary Had a Little Lamb",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/5/29/QmfKRvXoMB8oAj8CtdwoFLMaiERBJLSSHse7setmvaeYSH.mxl",
+   "title": "Mary had a little lamb",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/5/27/QmfJJYAoxwyhmrWbShP3kxKHhVf8ue9uZQMsN8CZ7jfDJY.mxl",
+   "title": "Mary Had a Little Lamb",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/2/QmX3wHfaKSvRfGpfG8BBeid7EroqxUitY4G4Yr6cAGj6cn.mxl",
+   "title": "Mary Had a Little Lamb",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 12,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

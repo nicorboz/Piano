@@ -1,0 +1,79 @@
+{
+ "id": "saints",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/7/25/QmPi4jYxW9DtS8wrdfRhEygpw8VbNE5TkGxB8VVsk2399Z.mxl",
+  "title": "WHEN THE SAINTS GO MARCHING IN",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/4/137774.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/9/57/QmRZfLDycQLh5u4FLK1XGxwtB1jex222YJbaRJw9YD4yuk.mxl",
+   "title": "Oh when the Saints",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/41/QmcRkqTkTZarjJDmdGUknRfZ8yPJhwtc8xBiJJ3f8pbJvR.mxl",
+   "title": "When The Saints Go Marching In",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/19/QmZf1jyQPt5TdcSyA6SQbs4NSraFmVKxJgRQAShmqurJg4.mxl",
+   "title": "When the saints go marching in - Traditional - easy piano",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/16/40/QmYrxdp39hEEzSErzqVgxazaEJuJXMsN9ENayUr8TrYZNN.mxl",
+   "title": "O when the Saints Go Marching In",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/44/QmctGvSQamBSkDQSVa7a8TPCBNSmds4Rxcom3qgVUsCNqM.mxl",
+   "title": "When the saints go marching in",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/52/QmWxcLDT4hwmQFjCX8BM4BMei9WaJNSbf4KiP1jSwbCGkv.mxl",
+   "title": "Oh! When the Saints",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/7/QmW8Y3fEieo9abDQzvzAK3VkAD2iSFrbUBoXqXG21zZMpm.mxl",
+   "title": "Oh when the saints",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/23/QmPhE1dugo2W59L25EdV6VekHehrp7JAtBXyRbz53iiFy5.mxl",
+   "title": "When the Saints Go Marching In",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/44/QmdtpWqKXDFP35CcjCSbpgAECYKVbYG8KxvvNThcSYQwSf.mxl",
+   "title": "Saints are Marchin' In",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/9/35/QmRoh67BnKP7MG3i3Wb9XmA6MsCn5jLMWJETiBGBRTB9U9.mxl",
+   "title": "When The Saints",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/6/48/QmNvfUZee3Z6Ro3bY7XWKgzYBcyHXuX4s4UjbFYVgYWgWU.mxl",
+   "title": "When the saints go marching in",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/6/36/QmNpFTjSEZHbK1b5famRkK2puaDqkja98KqQa3mkSL9tTR.mxl",
+   "title": "OH WHEN THE SAINTS",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 24,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

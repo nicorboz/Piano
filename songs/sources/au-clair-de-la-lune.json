@@ -1,0 +1,24 @@
+{
+ "id": "au-clair-de-la-lune",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/9/5/QmR6MMCHs4HKdXYsdAUi39nMVj4wFD1QRFzwbD52qmmFkR.mxl",
+  "title": "AU CLAIR DE LA LUNE",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/7/4680630.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/0/1/Qma2cUrzq22i1smSRsxvyW4Gfs6Hm8xFm2tRHM3fJZsKhZ.mxl",
+   "title": "AU CLAIR DE LA LUNE",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 5,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

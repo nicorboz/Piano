@@ -1,0 +1,104 @@
+{
+ "id": "ah-vous-dirai-je",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/14/15/QmWd41GkFRuYiwGkNvioJidExevkHeY5KHBRgaZsndNoLh.mxl",
+  "title": "Ah! vous dirai-je maman",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/6/5065730.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/9/3/QmR4UtTxvC5roBwJ71MDEwJNpGKeKJSwfEEixvoimYXrrb.mxl",
+   "title": "Twinkle Twinkle Little Star (Easy)",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/4/10/QmeA6P4Ea636UwD91Ja2AsRkEhxDz5JibGD2dAaKPzBkxH.mxl",
+   "title": "Twinkle Twinkle Little Star - Main Theme",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/25/QmPinqY1oto3v4qQZjnQ6Rmocg9PmKgtQE7774TYcXXytJ.mxl",
+   "title": "Ah! vous dirais-je Maman",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/0/29/QmaKH6cNhvXakjxeMGGKpGwX1jMStKxY7k68WhMd89LQnf.mxl",
+   "title": "Twinkle Twinkle Little Star",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/22/QmeGXGh9nnfkZmQJMTT8bHJVJGH7E7dYH6J2Y9QkoqKSVu.mxl",
+   "title": "Twinkle Twinkle Little Star",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/21/QmWgERLUsgy2CQWzY1mha3983yzoDvwSw1qgD17HEmE5K5.mxl",
+   "title": "Twinkle Twinkle Little Star",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/23/QmPhgWUn7t2Dc2pmAtuHJEJMF1oKpx7i2GRJPyK7GXJLhF.mxl",
+   "title": "Ah! vous dirai-je maman",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/18/QmPEMFWmPoq643zWAkj79wsRQCc4oBzGvwKFJdbFVWo7yg.mxl",
+   "title": "Twinkle Twinkle Little Star",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/19/QmdfcKyqHic2CyBkKEdu7KTqY8eRp2VWhp1o2TnV9cKzeP.mxl",
+   "title": "Twinkle Twinkle Little Star",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/11/QmUbWxzooVspR2i5v8nCU5EuJBe76cDqeEpoxX6LspBxrW.mxl",
+   "title": "Twinkle Twinkle Rearrangment",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/11/QmUbsV6pSNhwkQBP3uPTSY9tP73joc5HcN64BwiGTy8qvy.mxl",
+   "title": "Traditional music - Twinkle Twinkle Little Star - 11",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/10/QmUAkaCUm9DFBETZsfdq8eM6N75yTC1WRQUyaxpkxYc7ii.mxl",
+   "title": "Twinkle test",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/9/6/QmR7C9TEQUcmQtpTQSquMhgPHeW8wAcwtotmsP9jZeqisq.mxl",
+   "title": "Twinkle Twinkle Little Star",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/9/14/QmRCRGXuvBpwc4fLQCmFQ75PoLCyG2o5ZdPiVArth9Kfom.mxl",
+   "title": "Ah! vous dirai-je maman",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/39/QmeQdzzx74F7tSCFEof4ZCW1jZD7eJ6U5z5Fj7SgsPm8jp.mxl",
+   "title": "Twinkle Twinkle Little Star",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/4/14/QmeCR4v8mkjFaLNDKMX2A8zyW27C24XNT26yMYgaDL4zDm.mxl",
+   "title": "Estrellita",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/0/9/QmaaZYKGyKQ9KdcEjzeL1xp5EKRnFgJ54Y7Qgi1oyRgsjK.mxl",
+   "title": "Estrellita dónde estás?",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 35,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "toreador",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/13/21/QmVgQaXDvURSMcQm98FFF1ZBrpcpyVbHLa5QbRPJZ6xyuh.mxl",
+  "title": "Toréador Francis Poulenc",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/0/5348315.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 3,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "18 notes différentes (version facile : 5 à 8 visées)",
+   "3 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

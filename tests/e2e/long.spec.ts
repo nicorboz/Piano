@@ -8,7 +8,7 @@ import { expect, test } from '@playwright/test';
  */
 test('@long son et image synchronisés pendant 5 minutes de boucle en temps réel', async ({ page }) => {
   test.setTimeout(420_000);
-  await page.goto('/?test');
+  await page.goto('/?test&song=au-clair-de-la-lune');
   await page.getByTestId('start').click();
   await page.waitForFunction(() => (window as any).__piano?.transport, null, { timeout: 30_000 });
 

@@ -1,0 +1,51 @@
+{
+ "id": "brahms-lullaby",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/14/15/QmWdv6KowAARbx5s5JVye1exxw2ZH3Cy49r55T7Ao5ahRm.mxl",
+  "title": "Wiegenlied Op. 49 No. 4 [Lullaby] (Guten Abend gut Nacht) - Johannes Brahms",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/4/5750376.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/4/4/Qme5adgHb19NYvPayV9BepGAtFdM6znCPasnLE5uHmdk8D.mxl",
+   "title": "Wiegenlied - Lullaby - Johannes Brahms",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/25/QmWikheENT9orh2M7RRhv4aMyAQxKcodkqVj2ufsS7bMra.mxl",
+   "title": "Wiegenlied",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/7/55/QmPYotWtap1ACGEHgJDwmxjomKW1Hpj9oc1AdrdMV5EgQr.mxl",
+   "title": "Cradle Song",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/34/QmPNDphJzmNpSi63aWLL71Qu7VerxNCahXwKdb8JPtyPYT.mxl",
+   "title": "Wiegenlied",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/47/QmSUpUn6pUms7Wxegb4vVUDeAbjCzrfraWNf47M5i1Pzdp.mxl",
+   "title": "Wiegenlied",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/38/QmRq9gnf3wgJYk8L5VuzkXxCD6RGQxJKVDiknjXenZZpD5.mxl",
+   "title": "Wiegenlied",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 38,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "4 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "auld-lang-syne",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/11/21/QmTgrTW7qVmPtrQRLNzCWsUPapirMav2Nfg4GTBGY6j4cn.mxl",
+  "title": "Auld Lang Syne - Anonymous (Traditional)",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/6/5785873.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/6/56/QmNzyTEY9Q9KjVuMYpm8NhNTsQwbDsJsEpdmsTqciBjSaU.mxl",
+   "title": "Auld Lang Syne",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/55/QmPYTGunZqRpM8rmbWYzUoapVd2pi9xGRASdauFdSxqw7h.mxl",
+   "title": "Auld Lang Syne",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/7/Qmb8dASMJEX7LJTCQpR5uwmM7gNR5V9HG9GhUpRf1qLmq1.mxl",
+   "title": "Auld lang syne G Major",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/46/QmbuL3eU5vjKFMMaefumqiVaLbAVZyhCD7Gdd179vydzjD.mxl",
+   "title": "auld lang syne",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/42/QmbsLtwZTEpNo1EmopbixBsj7fDcUPui16gYhGcoDG9jRw.mxl",
+   "title": "Auld Lang Syne",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/2/20/QmcFy6Y6tMxMzf7V6hha1Jd8uWekV8tpxFD2QGHBt9t9Mg.mxl",
+   "title": "words Robert Burns - Auld Lang Syne",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/14/31/QmWmnHxmdpjbzT19X5ULo2zaEQZMU8k3ogNzk6s8xfqfvM.mxl",
+   "title": "Auld Lang Syne",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/9/Qmdaewu1SwbgMCfqL93WZgsbcxjTZxZRAgkD1JYRmkSHk7.mxl",
+   "title": "Auld Lang Syne (Song)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/16/46/QmYuDMSrEMSkCrxMiuvGZQvVg4yD5kwoSzKYpanNt78KFp.mxl",
+   "title": "Auld Lang Syne",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/47/QmSUpcy8rAPKmZkUpnmLcZGf7VggskaU7RGLCyUBETqrCF.mxl",
+   "title": "Auld Lang Syne",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/10/27/QmSJcf23hcWXjfJFxLfewPUSNotphgL9AhpbNfgJ1Egqcu.mxl",
+   "title": "Auld Lang Syne (Song)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/42/QmUsWWNtMiVvuk3XgJsRZ1Ttq5UJ4mEpu5cGQECyNjKFg2.mxl",
+   "title": "Traditional music - Auld Lang Syne (Modern Version)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/49/QmUVE3g85GLgBfaEQH2JHDFXDBkiga3CM4dKtbaB2GchKi.mxl",
+   "title": "Kansas Emigrant Song (Auld Lang Syne)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/9/50/QmRwLD4WV3YbHewRF7b4SYWPSHnJt4fsd89HehDCYnFnfU.mxl",
+   "title": "Auld Lang Syne. HS.15",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/46/QmeuPRnVnBk1hF8Qq5gDkm7cKBjDFrH9RDWWzehqTQUHrd.mxl",
+   "title": "Auld Lang Syne",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 40,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

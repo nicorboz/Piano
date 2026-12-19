@@ -1,0 +1,59 @@
+{
+ "id": "tannenbaum",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/11/52/QmTxUroMLpeiXFP5J7G15fRU6SS7rEwh58JKGtZdxm2hpr.mxl",
+  "title": "O Christmas Tree",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/6/5337861.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/16/16/QmYDY8DhnrW7oiBxe7uyALyuFaLU8uLpGb2Gb9SzSxLgmH.mxl",
+   "title": "O Christmas Tree O Christmas Tree",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/4/13/QmeciekexP9aNQVtSun3tL1x1SbCXnkTfwKEWxSg1FGPk3.mxl",
+   "title": "Mon beau sapin",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/41/QmcRdvD8QgLAbmC6dSRVNxWUNkQyd8aChsdAziqHUCENJT.mxl",
+   "title": "O Tannenbaum (see also the 1820 love song to the same tune) - Anonymous (Traditional)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/0/16/QmaDdsLJhzSkkeLfiP5EQsM1CVdqY45UaZtLiSyrW2Vqp8.mxl",
+   "title": "O Tannenbaum",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/8/20/QmQFWNx69mfxjRXLGudBLfb9zQptf282aNvqTAPvuKfR6s.mxl",
+   "title": "O Christmas Tree",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/11/6/QmT7THJfGypxXhCJwMVXX3QaMWudLfVkcRiF6f2xihmGC1.mxl",
+   "title": "Mon beau Sapin--DP-S",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/13/10/QmVAzQnWKZ8S3HGVUPBdzHue69pRs1NppCt2k7sz65R2RK.mxl",
+   "title": "Ach Tannenbaum",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/5/34/QmfN3oc6YFxahiXpNThBZvDp5LZyqdjsV2qcofpJwFWqsz.mxl",
+   "title": "O Tannenbaum",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 33,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

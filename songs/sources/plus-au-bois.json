@@ -1,0 +1,31 @@
+{
+ "id": "plus-au-bois",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/11/30/QmTLLDwz9RPbzkxAWCbRmwVXhzNqGVLb4Fb61jHKLsNEnc.mxl",
+  "title": "Traditional music - Nous n'irons plus au bois",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/2/5077373.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/14/37/QmWPwta2wVZwfYHRZYggyTmHNBJ21pCc27Fr2reuQimws8.mxl",
+   "title": "Nous n'irons plus au bois",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/13/QmUcRiAv6Xdfi5AdKw3gZWXrSLw8nZQtkpBvnAS5xir9a7.mxl",
+   "title": "Nous n'irons plus au bois",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 5,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "12 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "deck-halls",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/0/29/QmaKyHqP47MRvu2MDoZ6MuXFtKuz13o1FGdRH9Y4LtjGp7.mxl",
+  "title": "Deck The Hall",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/8/5841858.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/16/56/QmYz9DjpWH2KNfn6x68QT85Zo3bHZv4BBvz7ZusfFyf33e.mxl",
+   "title": "Deck The Hall",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/3/55/QmdYuzBvB9vcWojGc3UTkKab7n72RhxGJSKs2Zn2a2SpPx.mxl",
+   "title": "Deck the Hall",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/12/5/QmU678oD6asbmXco1VRjkMrL7u1tx4tK7QN9NP696byzZX.mxl",
+   "title": "Deck the Hall - Anonymous (Traditional)",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/4/7/Qme8qnU3x72QegcThMFRGJ2vXZt1ySZEtcgHxJpyYdAyoh.mxl",
+   "title": "Deck the Hall",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 6,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "10 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

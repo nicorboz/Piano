@@ -1,0 +1,59 @@
+{
+ "id": "canon",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/8/51/QmQWCXxYeM6GBdPYN2KcjU1QreL2f8jNBx7DpG2DXEon1j.mxl",
+  "title": "Canon In D Major P.37 Pachelbel",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/9/1632191.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/8/4/QmQ5NEuCTuGEdoCgFcVXQsCibuFB7QGdb2qriDGGXMN7us.mxl",
+   "title": "Canon or Cannon in D Johann Pachelbel",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/9/54/QmRy9W8Tdbn33CVt4TtsLgZUXbzEQ9CokbZwPavXJx896Z.mxl",
+   "title": "Canon in D for Trombone Quartet",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/0/QmP13SJkG16S3oTQB45TW1Uk8opXCJjTfMFm7BNeFuoDop.mxl",
+   "title": "Canon in D Major",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/3/52/QmdxCA3VDi1NqUXSYkU8w6vb9YztuwJMVNw4RErmAbsNPw.mxl",
+   "title": "Pachebel s Canon in D Major 2V 2C",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/31/QmZm56t5PLLBFfJbwaU37mRimkD9sPQcCejNwfrFVCamqG.mxl",
+   "title": "Canon in D Violin Duet",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/9/16/QmRDdGYfLCx5jhQr3jTUP5vPCevGiqAtbhWGAKwWEy9KTK.mxl",
+   "title": "Pachelbel canon",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/2/46/QmcuNskHsK6jnmSjHjVCxEZnp79QcyfwFsybafkyBgR9w7.mxl",
+   "title": "Canon in D",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 34,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 31 demi-tons (> 2 octaves)",
+   "13 déplacements de main trop rapides pour une petite main"
+  ],
+  "warnings": [
+   "21 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

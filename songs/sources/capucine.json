@@ -1,0 +1,18 @@
+{
+ "id": "capucine",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/3/13/QmdcHNcwhqGmB2SdXoQwS2wJFYMJvxZXVpsRUes6TNfCVh.mxl",
+  "title": "Dansons la capucine",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/4/4943753.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 1,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

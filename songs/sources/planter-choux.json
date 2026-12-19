@@ -1,0 +1,26 @@
+{
+ "id": "planter-choux",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/2/15/QmcdXFmqX9FaqAw11e1LY1aFn31YcFEkUwg8Hhwqs1AyEN.mxl",
+  "title": "Traditional music - Savez-vous planter les choux",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/5/4927053.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/4/6/Qme7exjZFvfpSmEEFq19bH1Tv8r3P9UeToWEcKgQrzRx8E.mxl",
+   "title": "Traditional music - Savez-vous planter les choux",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 2,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "2 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "amazing-grace",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/1/1/Qmb2Wf1hmJhL5ZQBpm7J8r6ZJzjS9EXgemeQEmSHofk1XJ.mxl",
+  "title": "Amazing Grace",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/2/1886676.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/2/10/QmcAYpPLdEUiDiE5wXWTbYR3E2A7cdbWya8APYgfz8SGxr.mxl",
+   "title": "Amazing Grace (easy piano)",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/14/QmWCMYT4Knxf3siD1RyqgaiT8ad3Gnvopkmqj5q8Moiq4f.mxl",
+   "title": "Amazing Grace in G",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/9/QmZaM6TQAnnkNmeykGb8PKtMk4okYoCPa8CM4LFpR25KLx.mxl",
+   "title": "Amazing Grace; SATB",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/2/25/QmciubEp3n7mSQpCK3W6gqumBRiS35U6ypRHJt2dwS3Q1d.mxl",
+   "title": "AMAZING GRACE",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 38,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

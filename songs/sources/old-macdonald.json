@@ -1,0 +1,18 @@
+{
+ "id": "old-macdonald",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/6/28/QmNkMwBc9exrMLMgC2CpRA3m1Ra5d9WNsdntGY7aeEeSkR.mxl",
+  "title": "Old McDonald",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/7/5934043.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 2,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+}

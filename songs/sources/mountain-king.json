@@ -1,0 +1,41 @@
+{
+ "id": "mountain-king",
+ "status": "source vérifiée",
+ "chosen": {
+  "file": "./mxl/9/45/QmRTWPHsmohLA5st7zMzdmeth38RCyytHroPkA2pCDLSCA.mxl",
+  "title": "In the Hall of the Mountain King",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/7/195515.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/12/43/QmUSArB5Yw9Hsf9RkqwHXHyYJsYSFVnQXx6dRfh4femfrL.mxl",
+   "title": "In The Hall of the Mountain King",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/4/57/QmeZVLT2WtZismicbFQeuAPk9Xoi3YihyEKNQPVBauJEXu.mxl",
+   "title": "In The Hall Of The Mountain King",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/0/25/Qmai6Z8LmsYhydvBb4D4teRjBdwVREjNoFGC8UufwPnLZP.mxl",
+   "title": "In the hall of the mountain king",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/6/26/QmNjgUgefNAtAy4FnYbqAZsyQuMN1Wf45RkdMqgbjsBVjr.mxl",
+   "title": "In the Hall of the Mountain King",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 15,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "14 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

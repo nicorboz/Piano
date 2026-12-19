@@ -1,0 +1,22 @@
+{
+ "id": "kleine-nachtmusik",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/16/46/QmYuFeVdC9sCjhyfmnMsvfRaEFkKcXGtqrMzM2Kd2wER3M.mxl",
+  "title": "Eine Kleine Nachtmusik",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/7/1476951.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 4,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 26 demi-tons (> 2 octaves)"
+  ],
+  "warnings": [
+   "24 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

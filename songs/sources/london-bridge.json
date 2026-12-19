@@ -1,0 +1,37 @@
+{
+ "id": "london-bridge",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/11/40/QmTreQZNDRF6BGst3DgCuzG1PfxMiH8i8dQKoGQmBcd4x9.mxl",
+  "title": "LONDON BRIDGE",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/3/4921936.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/11/44/QmTtzi9NCx5RezhJnuBM6HAFRz9Zua2WstLibKmaYLWiek.mxl",
+   "title": "London Bridge",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/22/QmVGp251eXekvgANru85eiAD9ezG5gsjR8Hvref54He9Tk.mxl",
+   "title": "LONDON BRIDGE",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/6/34/QmNNmZDF5GJmYTvgvA5acxn3yq1aGDFV4LDpDx1pP3SEJo.mxl",
+   "title": "LONDON BRIDGE",
+   "license": "publicdomain"
+  }
+ ],
+ "candidatesRead": 15,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "11 notes différentes (version facile : 5 à 8 visées)",
+   "3 déplacement(s) de main rapide(s)"
+  ]
+ }
+}

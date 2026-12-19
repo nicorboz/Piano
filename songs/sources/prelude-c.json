@@ -1,0 +1,84 @@
+{
+ "id": "prelude-c",
+ "status": "écarté",
+ "chosen": {
+  "file": "./mxl/0/40/Qmar5axBdWNRL7vchFDtQqo1cCaoV8XHSpF1K1ycTGLAgx.mxl",
+  "title": "BWV 846: The Well-tempered Clavier Book I - I (A = 415 Hz)",
+  "license": "cc-zero",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "pdmx_metadata": "./metadata/5/714811.json"
+ },
+ "confirmedBy": [
+  {
+   "file": "./mxl/1/24/QmbHzrXuDGNG3HyzLpeBNeZ9wAj4bTDGWsZ5xz56abM8D8.mxl",
+   "title": "Prelude I in C major BWV 846 - Well Tempered Clavier [First Book]",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/13/19/QmVf4NvWmiKAsctGpvYeUEtEV9t92SVTuMuXtswBFYMHr9.mxl",
+   "title": "Preludio I J S Bach Czerny",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/20/QmbFt6yc1EUxZvqTVUg7xQY531BbkUcxn8uL3VYrB2uwjB.mxl",
+   "title": "Das Wohltemperierte Klavier I - Praeludium in C-Dur (BWV 846)",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/7/15/QmPdXKTQYQ5oXddUe1Rvkw13trMaDVqtpgWg8GW7Sy4AER.mxl",
+   "title": "Bach Johann Sebastian - Praeludium 1 in C Dur - BWV 846",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/17/28/QmZkzoT5d8K6ccxJsPEQCxG9DaUEnQsdRBP2iPB2aDpBG4.mxl",
+   "title": "Prelude and Fugue 1 - OpenWTC",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/1/14/QmbCFquM8aUQDpuyePSudcRn5zufuDMmqtH5YBeQ7qQuPj.mxl",
+   "title": "Bach prelude in c major",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/50/QmWwDho7Hbg4WTZLCJRZx3SKuKqbpWSFznDP9na7G2yACn.mxl",
+   "title": "Prelude in C",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/12/24/QmUHEyeMSsaheL6iDje3iBvw1GEvDfbsnAsDpCMQEGuo1w.mxl",
+   "title": "Preludio I BWV846 Johann Sebastian Bach",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/9/QmWaQcc71PMV8qF5iS9HdbLUFbWgyet6EV8bDevqTVR2n9.mxl",
+   "title": "Bach - Das Wohltemperierte Klavier Erster Teil 1722 - BWV. 846 Praeludium I",
+   "license": "publicdomain"
+  },
+  {
+   "file": "./mxl/15/9/QmXav4npxd21fF1V23k2i3VcUYFupV8P4RhZwwYcLy9gV5.mxl",
+   "title": "BWV 846 The Well-tempered Clavier I - I (A = 415 hz) - Harpsichord sound",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/14/35/QmWoizMg3ySMrX1uad7GQSetGEVXcpauuawFnJAZ3xuUjq.mxl",
+   "title": "BWV 846 The Well-Tempered Clavier Part I Praeludium I",
+   "license": "cc-zero"
+  },
+  {
+   "file": "./mxl/6/17/QmNeV6QdqXjtzYSWPEosSnrGwAwQ9ig3K79XFeiSXtVC8p.mxl",
+   "title": "Prelude and Fugue 1 - OpenWTC",
+   "license": "cc-zero"
+  }
+ ],
+ "candidatesRead": 23,
+ "check": {
+  "ok": false,
+  "errors": [
+   "Étendue de 31 demi-tons (> 2 octaves)",
+   "45 déplacements de main trop rapides pour une petite main"
+  ],
+  "warnings": [
+   "27 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}

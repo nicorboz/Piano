@@ -1,0 +1,20 @@
+{
+ "id": "guilleri",
+ "status": "à écouter",
+ "chosen": {
+  "file": "./mxl/12/5/QmU69pdvdetm7VrKBeUdWPuU2E9V8zuVdgQ21uuWNyfMBs.mxl",
+  "title": "Traditional music - Compère Guilleri",
+  "license": "publicdomain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "pdmx_metadata": "./metadata/9/4596167.json"
+ },
+ "confirmedBy": [],
+ "candidatesRead": 1,
+ "check": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "9 notes différentes (version facile : 5 à 8 visées)"
+  ]
+ }
+}
